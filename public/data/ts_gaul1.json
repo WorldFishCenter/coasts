@@ -26801,11 +26801,11 @@
       },
       {
         "date": "2026-12-01T00:00:00Z",
-        "mean_cpue": 8.260321419,
+        "mean_cpue": 7.425596134,
         "mean_cpua": null,
-        "mean_rpue": 27.526393939,
+        "mean_rpue": 25.707916667,
         "mean_rpua": null,
-        "mean_price_kg": 3.934636371
+        "mean_price_kg": 4.001326029
       }
     ]
   },
