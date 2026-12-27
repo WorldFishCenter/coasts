@@ -6021,11 +6021,11 @@
       },
       {
         "date": "2026-12-01T00:00:00Z",
-        "mean_cpue": 13.957738095,
+        "mean_cpue": 12.538383838,
         "mean_cpua": null,
-        "mean_rpue": 27.021041667,
+        "mean_rpue": 23.553444444,
         "mean_rpua": null,
-        "mean_price_kg": 1.633917601
+        "mean_price_kg": 1.513854328
       }
     ]
   },
@@ -12051,11 +12051,11 @@
       },
       {
         "date": "2026-12-01T00:00:00Z",
-        "mean_cpue": 3.26434231,
+        "mean_cpue": 3.233151895,
         "mean_cpua": null,
-        "mean_rpue": 7.951395821,
+        "mean_rpue": 7.869941015,
         "mean_rpua": null,
-        "mean_price_kg": 2.551830045
+        "mean_price_kg": 2.549716578
       }
     ]
   },
@@ -18081,11 +18081,11 @@
       },
       {
         "date": "2026-12-01T00:00:00Z",
-        "mean_cpue": 4.856583145,
+        "mean_cpue": 4.833767524,
         "mean_cpua": null,
-        "mean_rpue": 11.491833809,
+        "mean_rpue": 11.4228259,
         "mean_rpua": null,
-        "mean_price_kg": 2.355577186
+        "mean_price_kg": 2.352141281
       }
     ]
   },
@@ -30141,11 +30141,11 @@
       },
       {
         "date": "2026-12-01T00:00:00Z",
-        "mean_cpue": 5.749726006,
+        "mean_cpue": 5.6108542,
         "mean_cpua": null,
-        "mean_rpue": 10.684522811,
+        "mean_rpue": 10.444732947,
         "mean_rpua": null,
-        "mean_price_kg": 1.988465905
+        "mean_price_kg": 1.99784539
       }
     ]
   },
@@ -33156,11 +33156,11 @@
       },
       {
         "date": "2026-12-01T00:00:00Z",
-        "mean_cpue": 11.527777778,
+        "mean_cpue": 13.857352941,
         "mean_cpua": null,
-        "mean_rpue": 26.598794444,
+        "mean_rpue": 27.267183854,
         "mean_rpua": null,
-        "mean_price_kg": 2.087091133
+        "mean_price_kg": 1.960320691
       }
     ]
   },
@@ -39186,11 +39186,11 @@
       },
       {
         "date": "2026-12-01T00:00:00Z",
-        "mean_cpue": 4.962944444,
+        "mean_cpue": 4.91281,
         "mean_cpua": null,
-        "mean_rpue": 13.302658315,
+        "mean_rpue": 13.325359483,
         "mean_rpua": null,
-        "mean_price_kg": 2.76377909
+        "mean_price_kg": 2.796095096
       }
     ]
   },
@@ -53664,11 +53664,11 @@
       },
       {
         "date": "2026-12-01T00:00:00Z",
-        "mean_cpue": 6.6934122,
+        "mean_cpue": 6.680409803,
         "mean_cpua": null,
-        "mean_rpue": 26.597200318,
+        "mean_rpue": 26.550651366,
         "mean_rpua": null,
-        "mean_price_kg": 4.178933332
+        "mean_price_kg": 4.169939478
       }
     ]
   },
