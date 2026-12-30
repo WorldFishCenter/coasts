@@ -49377,11 +49377,11 @@
       },
       {
         "date": "2026-12-01T00:00:00Z",
-        "mean_cpue": 0,
+        "mean_cpue": 5.804347826,
         "mean_cpua": null,
-        "mean_rpue": 0,
+        "mean_rpue": 16.23673913,
         "mean_rpua": null,
-        "mean_price_kg": null
+        "mean_price_kg": 2.938759305
       }
     ]
   },
