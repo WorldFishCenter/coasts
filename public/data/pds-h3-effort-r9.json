@@ -542,14 +542,14 @@
   {
     "h3_index": "897a7481067ffff",
     "year": 2026,
-    "fishing_hours": 5.0981,
-    "unique_trips": 43,
-    "n_active_days": 42,
-    "avg_fidelity": 0.0679,
-    "constancy": 0.1154,
-    "avg_hours_per_day": 0.1214,
-    "avg_visits_per_day": 1.0238,
-    "hours_per_trip": 0.1186
+    "fishing_hours": 5.3781,
+    "unique_trips": 44,
+    "n_active_days": 43,
+    "avg_fidelity": 0.072,
+    "constancy": 0.1181,
+    "avg_hours_per_day": 0.1251,
+    "avg_visits_per_day": 1.0233,
+    "hours_per_trip": 0.1222
   },
   {
     "h3_index": "897a748106bffff",
@@ -1850,14 +1850,14 @@
   {
     "h3_index": "897a7481393ffff",
     "year": 2026,
-    "fishing_hours": 22.6136,
-    "unique_trips": 145,
-    "n_active_days": 135,
-    "avg_fidelity": 0.0857,
-    "constancy": 0.3709,
-    "avg_hours_per_day": 0.1675,
-    "avg_visits_per_day": 1.0741,
-    "hours_per_trip": 0.156
+    "fishing_hours": 22.6708,
+    "unique_trips": 146,
+    "n_active_days": 136,
+    "avg_fidelity": 0.0855,
+    "constancy": 0.3736,
+    "avg_hours_per_day": 0.1667,
+    "avg_visits_per_day": 1.0735,
+    "hours_per_trip": 0.1553
   },
   {
     "h3_index": "897a7481397ffff",
@@ -1874,14 +1874,14 @@
   {
     "h3_index": "897a7481397ffff",
     "year": 2026,
-    "fishing_hours": 51.4464,
-    "unique_trips": 258,
-    "n_active_days": 195,
-    "avg_fidelity": 0.1427,
-    "constancy": 0.5357,
-    "avg_hours_per_day": 0.2638,
-    "avg_visits_per_day": 1.3231,
-    "hours_per_trip": 0.1994
+    "fishing_hours": 51.4981,
+    "unique_trips": 259,
+    "n_active_days": 196,
+    "avg_fidelity": 0.1423,
+    "constancy": 0.5385,
+    "avg_hours_per_day": 0.2627,
+    "avg_visits_per_day": 1.3214,
+    "hours_per_trip": 0.1988
   },
   {
     "h3_index": "897a748139bffff",
@@ -3458,14 +3458,14 @@
   {
     "h3_index": "897a7481a9bffff",
     "year": 2026,
-    "fishing_hours": 0.25,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.1282,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.25,
+    "fishing_hours": 0.2567,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0648,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.1283,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.25
+    "hours_per_trip": 0.1283
   },
   {
     "h3_index": "897a7481aa3ffff",
@@ -4118,14 +4118,14 @@
   {
     "h3_index": "897a7481e67ffff",
     "year": 2026,
-    "fishing_hours": 0.9033,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.1807,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.3011,
+    "fishing_hours": 0.9322,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.1371,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.2331,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3011
+    "hours_per_trip": 0.2331
   },
   {
     "h3_index": "897a7481e6bffff",
@@ -4142,14 +4142,14 @@
   {
     "h3_index": "897a7481e6bffff",
     "year": 2026,
-    "fishing_hours": 0.0039,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0025,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.0039,
+    "fishing_hours": 0.0128,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0022,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.0064,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0039
+    "hours_per_trip": 0.0064
   },
   {
     "h3_index": "897a7481e6fffff",
@@ -4166,14 +4166,14 @@
   {
     "h3_index": "897a7481e6fffff",
     "year": 2026,
-    "fishing_hours": 0.0889,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0275,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.0444,
+    "fishing_hours": 0.1606,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0235,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.0535,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0444
+    "hours_per_trip": 0.0535
   },
   {
     "h3_index": "897a7481e73ffff",
@@ -15578,14 +15578,14 @@
   {
     "h3_index": "897a748a443ffff",
     "year": 2026,
-    "fishing_hours": 0,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0,
+    "fishing_hours": 0.0289,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0127,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.0144,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0
+    "hours_per_trip": 0.0144
   },
   {
     "h3_index": "897a748a447ffff",
@@ -15626,26 +15626,38 @@
   {
     "h3_index": "897a748a453ffff",
     "year": 2026,
-    "fishing_hours": 0.0817,
+    "fishing_hours": 0.3444,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.1356,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.1722,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1722
+  },
+  {
+    "h3_index": "897a748a457ffff",
+    "year": 2026,
+    "fishing_hours": 0.0972,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.041,
+    "avg_fidelity": 0.0852,
     "constancy": 0.0027,
-    "avg_hours_per_day": 0.0817,
+    "avg_hours_per_day": 0.0972,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0817
+    "hours_per_trip": 0.0972
   },
   {
     "h3_index": "897a748a45bffff",
     "year": 2026,
-    "fishing_hours": 0.6589,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.3306,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.6589,
+    "fishing_hours": 1.0225,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.3246,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.5112,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.6589
+    "hours_per_trip": 0.5112
   },
   {
     "h3_index": "897a748a463ffff",
@@ -17042,14 +17054,14 @@
   {
     "h3_index": "897a748a887ffff",
     "year": 2026,
-    "fishing_hours": 0.4347,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0831,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.1449,
+    "fishing_hours": 0.4669,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0641,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.1167,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1449
+    "hours_per_trip": 0.1167
   },
   {
     "h3_index": "897a748a893ffff",
@@ -17090,14 +17102,14 @@
   {
     "h3_index": "897a748a897ffff",
     "year": 2026,
-    "fishing_hours": 0.1256,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.1636,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.1256,
+    "fishing_hours": 0.1322,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0826,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.0661,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1256
+    "hours_per_trip": 0.0661
   },
   {
     "h3_index": "897a748a89bffff",
@@ -17124,28 +17136,40 @@
     "hours_per_trip": 0.0494
   },
   {
+    "h3_index": "897a748a8a7ffff",
+    "year": 2026,
+    "fishing_hours": 0.395,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0862,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.395,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.395
+  },
+  {
     "h3_index": "897a748a8b3ffff",
     "year": 2026,
-    "fishing_hours": 1.0883,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.308,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.5442,
+    "fishing_hours": 1.4717,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.2332,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.4906,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.5442
+    "hours_per_trip": 0.4906
   },
   {
     "h3_index": "897a748a8b7ffff",
     "year": 2026,
-    "fishing_hours": 1.2783,
-    "unique_trips": 4,
+    "fishing_hours": 1.5678,
+    "unique_trips": 5,
     "n_active_days": 4,
-    "avg_fidelity": 0.2125,
+    "avg_fidelity": 0.1827,
     "constancy": 0.011,
-    "avg_hours_per_day": 0.3196,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3196
+    "avg_hours_per_day": 0.3919,
+    "avg_visits_per_day": 1.25,
+    "hours_per_trip": 0.3136
   },
   {
     "h3_index": "897a748a8bbffff",
@@ -17726,14 +17750,14 @@
   {
     "h3_index": "897a748a9d3ffff",
     "year": 2026,
-    "fishing_hours": 0.2303,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.149,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.2303,
+    "fishing_hours": 1.2819,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.1892,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.641,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2303
+    "hours_per_trip": 0.641
   },
   {
     "h3_index": "897a748a9d7ffff",
@@ -19044,6 +19068,18 @@
     "hours_per_trip": 0.6714
   },
   {
+    "h3_index": "897a748ad43ffff",
+    "year": 2026,
+    "fishing_hours": 1.1767,
+    "unique_trips": 1,
+    "n_active_days": 2,
+    "avg_fidelity": 0.2566,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.5883,
+    "avg_visits_per_day": 0.5,
+    "hours_per_trip": 1.1767
+  },
+  {
     "h3_index": "897a748ad47ffff",
     "year": 2025,
     "fishing_hours": 0.0283,
@@ -19070,14 +19106,14 @@
   {
     "h3_index": "897a748ad4bffff",
     "year": 2026,
-    "fishing_hours": 0.0689,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0142,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.023,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.023
+    "fishing_hours": 0.9233,
+    "unique_trips": 4,
+    "n_active_days": 5,
+    "avg_fidelity": 0.0573,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 0.1847,
+    "avg_visits_per_day": 0.8,
+    "hours_per_trip": 0.2308
   },
   {
     "h3_index": "897a748ad4fffff",
@@ -19116,6 +19152,18 @@
     "hours_per_trip": 0.2511
   },
   {
+    "h3_index": "897a748ad5bffff",
+    "year": 2026,
+    "fishing_hours": 0.2083,
+    "unique_trips": 1,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0454,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.1042,
+    "avg_visits_per_day": 0.5,
+    "hours_per_trip": 0.2083
+  },
+  {
     "h3_index": "897a748ad63ffff",
     "year": 2025,
     "fishing_hours": 0.6122,
@@ -19142,14 +19190,14 @@
   {
     "h3_index": "897a748ad6bffff",
     "year": 2026,
-    "fishing_hours": 0.7558,
-    "unique_trips": 2,
+    "fishing_hours": 0.8269,
+    "unique_trips": 3,
     "n_active_days": 2,
-    "avg_fidelity": 0.245,
+    "avg_fidelity": 0.1685,
     "constancy": 0.0055,
-    "avg_hours_per_day": 0.3779,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3779
+    "avg_hours_per_day": 0.4135,
+    "avg_visits_per_day": 1.5,
+    "hours_per_trip": 0.2756
   },
   {
     "h3_index": "897a748ad6fffff",
@@ -64209,6 +64257,18 @@
     "hours_per_trip": 0.1569
   },
   {
+    "h3_index": "897b48c1c03ffff",
+    "year": 2026,
+    "fishing_hours": 0.0133,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 1,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0133,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0133
+  },
+  {
     "h3_index": "897b48c1c07ffff",
     "year": 2025,
     "fishing_hours": 0.4689,
@@ -68829,6 +68889,18 @@
     "hours_per_trip": 0.2772
   },
   {
+    "h3_index": "897b48c8c07ffff",
+    "year": 2026,
+    "fishing_hours": 0.1561,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.3367,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1561,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1561
+  },
+  {
     "h3_index": "897b48c8c0bffff",
     "year": 2026,
     "fishing_hours": 0.4017,
@@ -68963,14 +69035,14 @@
   {
     "h3_index": "897b48c8cabffff",
     "year": 2026,
-    "fishing_hours": 0.125,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0894,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.125,
+    "fishing_hours": 0.3911,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.3317,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.1956,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.125
+    "hours_per_trip": 0.1956
   },
   {
     "h3_index": "897b48c8cafffff",
@@ -68983,6 +69055,18 @@
     "avg_hours_per_day": 0.2925,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.2925
+  },
+  {
+    "h3_index": "897b48c8cbbffff",
+    "year": 2026,
+    "fishing_hours": 0.0414,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0893,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0414,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0414
   },
   {
     "h3_index": "897b48c8d27ffff",
@@ -91538,7 +91622,7 @@
     "fishing_hours": 0.4994,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.1323,
+    "avg_fidelity": 0.081,
     "constancy": 0.0027,
     "avg_hours_per_day": 0.4994,
     "avg_visits_per_day": 1,
@@ -92087,14 +92171,14 @@
   {
     "h3_index": "897b4a10283ffff",
     "year": 2026,
-    "fishing_hours": 0.3711,
+    "fishing_hours": 0.8422,
     "unique_trips": 1,
     "n_active_days": 2,
-    "avg_fidelity": 0.0983,
+    "avg_fidelity": 0.1366,
     "constancy": 0.0055,
-    "avg_hours_per_day": 0.1856,
+    "avg_hours_per_day": 0.4211,
     "avg_visits_per_day": 0.5,
-    "hours_per_trip": 0.3711
+    "hours_per_trip": 0.8422
   },
   {
     "h3_index": "897b4a10287ffff",
@@ -92111,14 +92195,14 @@
   {
     "h3_index": "897b4a10287ffff",
     "year": 2026,
-    "fishing_hours": 2.7369,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.4337,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 1.3685,
+    "fishing_hours": 2.8122,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.2932,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.9374,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 1.3685
+    "hours_per_trip": 0.9374
   },
   {
     "h3_index": "897b4a1028bffff",
@@ -92138,7 +92222,7 @@
     "fishing_hours": 0.3317,
     "unique_trips": 2,
     "n_active_days": 2,
-    "avg_fidelity": 0.0429,
+    "avg_fidelity": 0.0268,
     "constancy": 0.0055,
     "avg_hours_per_day": 0.1658,
     "avg_visits_per_day": 1,
@@ -92183,14 +92267,26 @@
   {
     "h3_index": "897b4a10293ffff",
     "year": 2026,
-    "fishing_hours": 1.9906,
+    "fishing_hours": 3.8236,
     "unique_trips": 1,
     "n_active_days": 2,
-    "avg_fidelity": 0.5272,
+    "avg_fidelity": 0.6203,
     "constancy": 0.0055,
-    "avg_hours_per_day": 0.9953,
+    "avg_hours_per_day": 1.9118,
     "avg_visits_per_day": 0.5,
-    "hours_per_trip": 1.9906
+    "hours_per_trip": 3.8236
+  },
+  {
+    "h3_index": "897b4a10297ffff",
+    "year": 2026,
+    "fishing_hours": 0.0094,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0015,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0094,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0094
   },
   {
     "h3_index": "897b4a1029bffff",
@@ -93698,7 +93794,7 @@
     "fishing_hours": 0.9511,
     "unique_trips": 2,
     "n_active_days": 2,
-    "avg_fidelity": 0.1207,
+    "avg_fidelity": 0.0899,
     "constancy": 0.0055,
     "avg_hours_per_day": 0.4756,
     "avg_visits_per_day": 1,
@@ -109811,14 +109907,14 @@
   {
     "h3_index": "897b4a17027ffff",
     "year": 2026,
-    "fishing_hours": 1.3275,
-    "unique_trips": 1,
-    "n_active_days": 2,
-    "avg_fidelity": 0.2493,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.6637,
-    "avg_visits_per_day": 0.5,
-    "hours_per_trip": 1.3275
+    "fishing_hours": 1.4733,
+    "unique_trips": 2,
+    "n_active_days": 3,
+    "avg_fidelity": 0.1364,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.4911,
+    "avg_visits_per_day": 0.6667,
+    "hours_per_trip": 0.7367
   },
   {
     "h3_index": "897b4a1702bffff",
@@ -109859,14 +109955,14 @@
   {
     "h3_index": "897b4a1702fffff",
     "year": 2026,
-    "fishing_hours": 0.6625,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.1123,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.6625,
+    "fishing_hours": 0.7592,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.064,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.3796,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.6625
+    "hours_per_trip": 0.3796
   },
   {
     "h3_index": "897b4a17033ffff",
@@ -109895,14 +109991,14 @@
   {
     "h3_index": "897b4a17037ffff",
     "year": 2026,
-    "fishing_hours": 1.1461,
-    "unique_trips": 1,
-    "n_active_days": 2,
-    "avg_fidelity": 0.2153,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.5731,
-    "avg_visits_per_day": 0.5,
-    "hours_per_trip": 1.1461
+    "fishing_hours": 1.1886,
+    "unique_trips": 2,
+    "n_active_days": 3,
+    "avg_fidelity": 0.1111,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.3962,
+    "avg_visits_per_day": 0.6667,
+    "hours_per_trip": 0.5943
   },
   {
     "h3_index": "897b4a1703bffff",
@@ -110315,14 +110411,14 @@
   {
     "h3_index": "897b4a1710bffff",
     "year": 2026,
-    "fishing_hours": 0.4483,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0485,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.4483,
+    "fishing_hours": 0.7556,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.049,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.3778,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.4483
+    "hours_per_trip": 0.3778
   },
   {
     "h3_index": "897b4a1710fffff",
@@ -110457,6 +110553,18 @@
     "hours_per_trip": 0.5634
   },
   {
+    "h3_index": "897b4a17143ffff",
+    "year": 2026,
+    "fishing_hours": 0.1369,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0221,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1369,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1369
+  },
+  {
     "h3_index": "897b4a17147ffff",
     "year": 2025,
     "fishing_hours": 1.3644,
@@ -110483,14 +110591,14 @@
   {
     "h3_index": "897b4a1714bffff",
     "year": 2026,
-    "fishing_hours": 0.2033,
-    "unique_trips": 1,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0345,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.1017,
-    "avg_visits_per_day": 0.5,
-    "hours_per_trip": 0.2033
+    "fishing_hours": 0.2264,
+    "unique_trips": 2,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0191,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.0755,
+    "avg_visits_per_day": 0.6667,
+    "hours_per_trip": 0.1132
   },
   {
     "h3_index": "897b4a1714fffff",
@@ -110505,6 +110613,18 @@
     "hours_per_trip": 0.5581
   },
   {
+    "h3_index": "897b4a1714fffff",
+    "year": 2026,
+    "fishing_hours": 0.0114,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0018,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0114,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0114
+  },
+  {
     "h3_index": "897b4a17153ffff",
     "year": 2025,
     "fishing_hours": 4.1508,
@@ -110517,6 +110637,18 @@
     "hours_per_trip": 2.0754
   },
   {
+    "h3_index": "897b4a17153ffff",
+    "year": 2026,
+    "fishing_hours": 3.8861,
+    "unique_trips": 1,
+    "n_active_days": 2,
+    "avg_fidelity": 0.627,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 1.9431,
+    "avg_visits_per_day": 0.5,
+    "hours_per_trip": 3.8861
+  },
+  {
     "h3_index": "897b4a17157ffff",
     "year": 2025,
     "fishing_hours": 4.1656,
@@ -110527,6 +110659,18 @@
     "avg_hours_per_day": 0.6943,
     "avg_visits_per_day": 0.8333,
     "hours_per_trip": 0.8331
+  },
+  {
+    "h3_index": "897b4a17157ffff",
+    "year": 2026,
+    "fishing_hours": 0.0811,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0131,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0811,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0811
   },
   {
     "h3_index": "897b4a1715bffff",
@@ -110543,14 +110687,14 @@
   {
     "h3_index": "897b4a1715bffff",
     "year": 2026,
-    "fishing_hours": 0.4492,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0761,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.4492,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.4492
+    "fishing_hours": 1.6908,
+    "unique_trips": 2,
+    "n_active_days": 3,
+    "avg_fidelity": 0.1382,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.5636,
+    "avg_visits_per_day": 0.6667,
+    "hours_per_trip": 0.8454
   },
   {
     "h3_index": "897b4a17163ffff",
@@ -110923,6 +111067,18 @@
     "avg_hours_per_day": 0.726,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.726
+  },
+  {
+    "h3_index": "897b4a171cbffff",
+    "year": 2026,
+    "fishing_hours": 0.1994,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0322,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1994,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1994
   },
   {
     "h3_index": "897b4a171cfffff",
@@ -112247,14 +112403,14 @@
   {
     "h3_index": "897b4a17397ffff",
     "year": 2026,
-    "fishing_hours": 1.5967,
-    "unique_trips": 2,
-    "n_active_days": 3,
-    "avg_fidelity": 0.1356,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.5322,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 0.7983
+    "fishing_hours": 1.6222,
+    "unique_trips": 3,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0918,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.4056,
+    "avg_visits_per_day": 0.75,
+    "hours_per_trip": 0.5407
   },
   {
     "h3_index": "897b4a173a3ffff",
@@ -126902,7 +127058,7 @@
     "fishing_hours": 1.5247,
     "unique_trips": 5,
     "n_active_days": 5,
-    "avg_fidelity": 0.1116,
+    "avg_fidelity": 0.1117,
     "constancy": 0.0137,
     "avg_hours_per_day": 0.3049,
     "avg_visits_per_day": 1,
@@ -126926,7 +127082,7 @@
     "fishing_hours": 16.2258,
     "unique_trips": 20,
     "n_active_days": 20,
-    "avg_fidelity": 0.3283,
+    "avg_fidelity": 0.3284,
     "constancy": 0.0549,
     "avg_hours_per_day": 0.8113,
     "avg_visits_per_day": 1,
@@ -126950,7 +127106,7 @@
     "fishing_hours": 7.015,
     "unique_trips": 12,
     "n_active_days": 12,
-    "avg_fidelity": 0.2029,
+    "avg_fidelity": 0.2032,
     "constancy": 0.033,
     "avg_hours_per_day": 0.5846,
     "avg_visits_per_day": 1,
@@ -126974,7 +127130,7 @@
     "fishing_hours": 0.6367,
     "unique_trips": 2,
     "n_active_days": 2,
-    "avg_fidelity": 0.1215,
+    "avg_fidelity": 0.1201,
     "constancy": 0.0055,
     "avg_hours_per_day": 0.3183,
     "avg_visits_per_day": 1,
@@ -127034,7 +127190,7 @@
     "fishing_hours": 0.5244,
     "unique_trips": 2,
     "n_active_days": 2,
-    "avg_fidelity": 0.1009,
+    "avg_fidelity": 0.0997,
     "constancy": 0.0055,
     "avg_hours_per_day": 0.2622,
     "avg_visits_per_day": 1,
@@ -127871,14 +128027,14 @@
   {
     "h3_index": "897b4a48863ffff",
     "year": 2026,
-    "fishing_hours": 0.0586,
+    "fishing_hours": 0.3086,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.0341,
+    "avg_fidelity": 0.1553,
     "constancy": 0.0027,
-    "avg_hours_per_day": 0.0586,
+    "avg_hours_per_day": 0.3086,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0586
+    "hours_per_trip": 0.3086
   },
   {
     "h3_index": "897b4a4886bffff",
@@ -127922,7 +128078,7 @@
     "fishing_hours": 0.5267,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.3067,
+    "avg_fidelity": 0.265,
     "constancy": 0.0027,
     "avg_hours_per_day": 0.5267,
     "avg_visits_per_day": 1,
@@ -128111,14 +128267,14 @@
   {
     "h3_index": "897b4a488b7ffff",
     "year": 2026,
-    "fishing_hours": 6.6303,
-    "unique_trips": 20,
-    "n_active_days": 20,
-    "avg_fidelity": 0.2253,
-    "constancy": 0.0549,
-    "avg_hours_per_day": 0.3315,
+    "fishing_hours": 6.6464,
+    "unique_trips": 21,
+    "n_active_days": 21,
+    "avg_fidelity": 0.234,
+    "constancy": 0.0577,
+    "avg_hours_per_day": 0.3165,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3315
+    "hours_per_trip": 0.3165
   },
   {
     "h3_index": "897b4a488bbffff",
@@ -128390,7 +128546,7 @@
     "fishing_hours": 0.8692,
     "unique_trips": 2,
     "n_active_days": 2,
-    "avg_fidelity": 0.1252,
+    "avg_fidelity": 0.1256,
     "constancy": 0.0055,
     "avg_hours_per_day": 0.4346,
     "avg_visits_per_day": 1,
@@ -128414,7 +128570,7 @@
     "fishing_hours": 51.7714,
     "unique_trips": 64,
     "n_active_days": 55,
-    "avg_fidelity": 0.2321,
+    "avg_fidelity": 0.2322,
     "constancy": 0.1511,
     "avg_hours_per_day": 0.9413,
     "avg_visits_per_day": 1.1636,
@@ -128594,7 +128750,7 @@
     "fishing_hours": 49.0092,
     "unique_trips": 60,
     "n_active_days": 51,
-    "avg_fidelity": 0.2294,
+    "avg_fidelity": 0.2295,
     "constancy": 0.1401,
     "avg_hours_per_day": 0.961,
     "avg_visits_per_day": 1.1765,
@@ -128930,7 +129086,7 @@
     "fishing_hours": 1.6325,
     "unique_trips": 4,
     "n_active_days": 4,
-    "avg_fidelity": 0.2507,
+    "avg_fidelity": 0.2508,
     "constancy": 0.011,
     "avg_hours_per_day": 0.4081,
     "avg_visits_per_day": 1,
@@ -129107,14 +129263,14 @@
   {
     "h3_index": "897b4a48d6bffff",
     "year": 2026,
-    "fishing_hours": 4.0289,
-    "unique_trips": 18,
-    "n_active_days": 18,
-    "avg_fidelity": 0.19,
-    "constancy": 0.0495,
-    "avg_hours_per_day": 0.2238,
+    "fishing_hours": 4.0522,
+    "unique_trips": 19,
+    "n_active_days": 19,
+    "avg_fidelity": 0.2111,
+    "constancy": 0.0522,
+    "avg_hours_per_day": 0.2133,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2238
+    "hours_per_trip": 0.2133
   },
   {
     "h3_index": "897b4a48d73ffff",
@@ -129242,7 +129398,7 @@
     "fishing_hours": 35.3644,
     "unique_trips": 56,
     "n_active_days": 56,
-    "avg_fidelity": 0.357,
+    "avg_fidelity": 0.3566,
     "constancy": 0.1538,
     "avg_hours_per_day": 0.6315,
     "avg_visits_per_day": 1,
@@ -129926,7 +130082,7 @@
     "fishing_hours": 1.6331,
     "unique_trips": 3,
     "n_active_days": 3,
-    "avg_fidelity": 0.1841,
+    "avg_fidelity": 0.1835,
     "constancy": 0.0082,
     "avg_hours_per_day": 0.5444,
     "avg_visits_per_day": 1,
@@ -131726,7 +131882,7 @@
     "fishing_hours": 9.0211,
     "unique_trips": 13,
     "n_active_days": 13,
-    "avg_fidelity": 0.3448,
+    "avg_fidelity": 0.3446,
     "constancy": 0.0357,
     "avg_hours_per_day": 0.6939,
     "avg_visits_per_day": 1,
@@ -131786,7 +131942,7 @@
     "fishing_hours": 17.6544,
     "unique_trips": 27,
     "n_active_days": 27,
-    "avg_fidelity": 0.2897,
+    "avg_fidelity": 0.2896,
     "constancy": 0.0742,
     "avg_hours_per_day": 0.6539,
     "avg_visits_per_day": 1,
@@ -131822,7 +131978,7 @@
     "fishing_hours": 6.6006,
     "unique_trips": 9,
     "n_active_days": 9,
-    "avg_fidelity": 0.3236,
+    "avg_fidelity": 0.3231,
     "constancy": 0.0247,
     "avg_hours_per_day": 0.7334,
     "avg_visits_per_day": 1,
@@ -131858,7 +132014,7 @@
     "fishing_hours": 7.5297,
     "unique_trips": 17,
     "n_active_days": 17,
-    "avg_fidelity": 0.2263,
+    "avg_fidelity": 0.2265,
     "constancy": 0.0467,
     "avg_hours_per_day": 0.4429,
     "avg_visits_per_day": 1,
@@ -132002,7 +132158,7 @@
     "fishing_hours": 24.8658,
     "unique_trips": 66,
     "n_active_days": 67,
-    "avg_fidelity": 0.2209,
+    "avg_fidelity": 0.2207,
     "constancy": 0.1841,
     "avg_hours_per_day": 0.3711,
     "avg_visits_per_day": 0.9851,
@@ -132182,7 +132338,7 @@
     "fishing_hours": 10.0647,
     "unique_trips": 20,
     "n_active_days": 20,
-    "avg_fidelity": 0.2828,
+    "avg_fidelity": 0.283,
     "constancy": 0.0549,
     "avg_hours_per_day": 0.5032,
     "avg_visits_per_day": 1,
@@ -132218,7 +132374,7 @@
     "fishing_hours": 8.3503,
     "unique_trips": 18,
     "n_active_days": 18,
-    "avg_fidelity": 0.2273,
+    "avg_fidelity": 0.2267,
     "constancy": 0.0495,
     "avg_hours_per_day": 0.4639,
     "avg_visits_per_day": 1,
@@ -132254,7 +132410,7 @@
     "fishing_hours": 12.695,
     "unique_trips": 30,
     "n_active_days": 30,
-    "avg_fidelity": 0.2899,
+    "avg_fidelity": 0.2902,
     "constancy": 0.0824,
     "avg_hours_per_day": 0.4232,
     "avg_visits_per_day": 1,
@@ -170121,14 +170277,14 @@
   {
     "h3_index": "897b4c01463ffff",
     "year": 2026,
-    "fishing_hours": 1.0111,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.4618,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 1.0111,
+    "fishing_hours": 1.4397,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.3053,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.7199,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 1.0111
+    "hours_per_trip": 0.7199
   },
   {
     "h3_index": "897b4c0146bffff",
@@ -170145,14 +170301,14 @@
   {
     "h3_index": "897b4c0146bffff",
     "year": 2026,
-    "fishing_hours": 0.9453,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.284,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.4726,
+    "fishing_hours": 1.1819,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.2167,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.394,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.4726
+    "hours_per_trip": 0.394
   },
   {
     "h3_index": "897b4c0146fffff",
@@ -170181,26 +170337,26 @@
   {
     "h3_index": "897b4c01473ffff",
     "year": 2026,
-    "fishing_hours": 1.4344,
-    "unique_trips": 4,
-    "n_active_days": 4,
-    "avg_fidelity": 0.1448,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.3586,
+    "fishing_hours": 2.1878,
+    "unique_trips": 5,
+    "n_active_days": 5,
+    "avg_fidelity": 0.1682,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 0.4376,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3586
+    "hours_per_trip": 0.4376
   },
   {
     "h3_index": "897b4c01477ffff",
     "year": 2026,
-    "fishing_hours": 0.1325,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0554,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.1325,
+    "fishing_hours": 0.5214,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0952,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.2607,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1325
+    "hours_per_trip": 0.2607
   },
   {
     "h3_index": "897b4c0147bffff",
@@ -172457,6 +172613,18 @@
     "avg_hours_per_day": 0.96,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.96
+  },
+  {
+    "h3_index": "897b4c03477ffff",
+    "year": 2026,
+    "fishing_hours": 0.0933,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0401,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0933,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0933
   },
   {
     "h3_index": "897b4c0354bffff",
@@ -201679,6 +201847,18 @@
     "hours_per_trip": 0.7709
   },
   {
+    "h3_index": "897b4c19107ffff",
+    "year": 2026,
+    "fishing_hours": 0.1564,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.2713,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1564,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1564
+  },
+  {
     "h3_index": "897b4c1910bffff",
     "year": 2026,
     "fishing_hours": 0.0731,
@@ -201693,14 +201873,14 @@
   {
     "h3_index": "897b4c1910fffff",
     "year": 2026,
-    "fishing_hours": 1.1319,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.2094,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.566,
+    "fishing_hours": 1.2364,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.2,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.4121,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.566
+    "hours_per_trip": 0.4121
   },
   {
     "h3_index": "897b4c19117ffff",
@@ -201741,14 +201921,14 @@
   {
     "h3_index": "897b4c1912bffff",
     "year": 2026,
-    "fishing_hours": 0.2275,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0868,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.1138,
+    "fishing_hours": 0.2772,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0866,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.0924,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1138
+    "hours_per_trip": 0.0924
   },
   {
     "h3_index": "897b4c19133ffff",
@@ -201777,14 +201957,14 @@
   {
     "h3_index": "897b4c1913bffff",
     "year": 2026,
-    "fishing_hours": 0.1297,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0687,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.1297,
+    "fishing_hours": 0.3956,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.2649,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.1978,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1297
+    "hours_per_trip": 0.1978
   },
   {
     "h3_index": "897b4c1918fffff",
@@ -202173,14 +202353,14 @@
   {
     "h3_index": "897b4c1984fffff",
     "year": 2026,
-    "fishing_hours": 1.3375,
-    "unique_trips": 2,
-    "n_active_days": 3,
-    "avg_fidelity": 0.2043,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.4458,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 0.6688
+    "fishing_hours": 1.4678,
+    "unique_trips": 3,
+    "n_active_days": 4,
+    "avg_fidelity": 0.1548,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.3669,
+    "avg_visits_per_day": 0.75,
+    "hours_per_trip": 0.4893
   },
   {
     "h3_index": "897b4c1985bffff",
@@ -202193,6 +202373,18 @@
     "avg_hours_per_day": 0.2522,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.2522
+  },
+  {
+    "h3_index": "897b4c1987bffff",
+    "year": 2026,
+    "fishing_hours": 0.2561,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.11,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.2561,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.2561
   },
   {
     "h3_index": "897b4c19ab3ffff",
@@ -202209,14 +202401,14 @@
   {
     "h3_index": "897b4c19ab3ffff",
     "year": 2026,
-    "fishing_hours": 2.2244,
-    "unique_trips": 2,
-    "n_active_days": 4,
-    "avg_fidelity": 0.351,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.5561,
-    "avg_visits_per_day": 0.5,
-    "hours_per_trip": 1.1122
+    "fishing_hours": 4.0497,
+    "unique_trips": 3,
+    "n_active_days": 5,
+    "avg_fidelity": 0.4952,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 0.8099,
+    "avg_visits_per_day": 0.6,
+    "hours_per_trip": 1.3499
   },
   {
     "h3_index": "897b4c19ab7ffff",
@@ -202233,14 +202425,14 @@
   {
     "h3_index": "897b4c19ab7ffff",
     "year": 2026,
-    "fishing_hours": 5.3789,
-    "unique_trips": 4,
-    "n_active_days": 5,
-    "avg_fidelity": 0.7136,
-    "constancy": 0.0137,
-    "avg_hours_per_day": 1.0758,
-    "avg_visits_per_day": 0.8,
-    "hours_per_trip": 1.3447
+    "fishing_hours": 6.4744,
+    "unique_trips": 6,
+    "n_active_days": 6,
+    "avg_fidelity": 0.5395,
+    "constancy": 0.0165,
+    "avg_hours_per_day": 1.0791,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 1.0791
   },
   {
     "h3_index": "897b4c19b27ffff",
@@ -210847,6 +211039,18 @@
     "hours_per_trip": 0.025
   },
   {
+    "h3_index": "897b4c4091bffff",
+    "year": 2026,
+    "fishing_hours": 0.1114,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0569,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1114,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1114
+  },
+  {
     "h3_index": "897b4c40923ffff",
     "year": 2026,
     "fishing_hours": 0.3825,
@@ -210929,6 +211133,18 @@
     "avg_hours_per_day": 0.0636,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.0636
+  },
+  {
+    "h3_index": "897b4c40957ffff",
+    "year": 2026,
+    "fishing_hours": 0.0894,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0457,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0894,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0894
   },
   {
     "h3_index": "897b4c40967ffff",
@@ -211029,14 +211245,14 @@
   {
     "h3_index": "897b4c409a3ffff",
     "year": 2026,
-    "fishing_hours": 1.3042,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.332,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.6521,
+    "fishing_hours": 1.95,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.3313,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.65,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.6521
+    "hours_per_trip": 0.65
   },
   {
     "h3_index": "897b4c409a7ffff",
@@ -211087,28 +211303,40 @@
     "hours_per_trip": 0.3106
   },
   {
-    "h3_index": "897b4c409c3ffff",
+    "h3_index": "897b4c409bbffff",
     "year": 2026,
-    "fishing_hours": 0.1133,
+    "fishing_hours": 0.0053,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.1196,
+    "avg_fidelity": 0.0027,
     "constancy": 0.0027,
-    "avg_hours_per_day": 0.1133,
+    "avg_hours_per_day": 0.0053,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1133
+    "hours_per_trip": 0.0053
+  },
+  {
+    "h3_index": "897b4c409c3ffff",
+    "year": 2026,
+    "fishing_hours": 0.1939,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0804,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.0969,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0969
   },
   {
     "h3_index": "897b4c409c7ffff",
     "year": 2026,
-    "fishing_hours": 1.0817,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.2294,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.3606,
+    "fishing_hours": 1.3922,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.2117,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.3481,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3606
+    "hours_per_trip": 0.3481
   },
   {
     "h3_index": "897b4c409cfffff",
@@ -211123,16 +211351,28 @@
     "hours_per_trip": 0.1175
   },
   {
+    "h3_index": "897b4c409d3ffff",
+    "year": 2026,
+    "fishing_hours": 0.2522,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.1288,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.2522,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.2522
+  },
+  {
     "h3_index": "897b4c409d7ffff",
     "year": 2026,
-    "fishing_hours": 2.3603,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.6298,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.7868,
+    "fishing_hours": 2.8236,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.5315,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.7059,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.7868
+    "hours_per_trip": 0.7059
   },
   {
     "h3_index": "897b4c40d27ffff",
@@ -213321,14 +213561,14 @@
   {
     "h3_index": "897b4c4eaa3ffff",
     "year": 2026,
-    "fishing_hours": 1.6044,
-    "unique_trips": 5,
-    "n_active_days": 5,
-    "avg_fidelity": 0.5042,
-    "constancy": 0.0137,
-    "avg_hours_per_day": 0.3209,
+    "fishing_hours": 2.1311,
+    "unique_trips": 6,
+    "n_active_days": 6,
+    "avg_fidelity": 0.5869,
+    "constancy": 0.0165,
+    "avg_hours_per_day": 0.3552,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3209
+    "hours_per_trip": 0.3552
   },
   {
     "h3_index": "897b4c4eaafffff",
@@ -230301,14 +230541,14 @@
   {
     "h3_index": "897b4c64627ffff",
     "year": 2026,
-    "fishing_hours": 0.9044,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.2379,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.9044,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.9044
+    "fishing_hours": 6.9089,
+    "unique_trips": 2,
+    "n_active_days": 3,
+    "avg_fidelity": 0.6036,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 2.303,
+    "avg_visits_per_day": 0.6667,
+    "hours_per_trip": 3.4544
   },
   {
     "h3_index": "897b4c6462bffff",
@@ -230349,14 +230589,14 @@
   {
     "h3_index": "897b4c6462fffff",
     "year": 2026,
-    "fishing_hours": 0.9758,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.1283,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.4879,
+    "fishing_hours": 1.1653,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0957,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.3884,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.4879
+    "hours_per_trip": 0.3884
   },
   {
     "h3_index": "897b4c64633ffff",
@@ -234461,6 +234701,18 @@
     "avg_hours_per_day": 0.031,
     "avg_visits_per_day": 0.5,
     "hours_per_trip": 0.0619
+  },
+  {
+    "h3_index": "897b4c65327ffff",
+    "year": 2026,
+    "fishing_hours": 0.0125,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0068,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0125,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0125
   },
   {
     "h3_index": "897b4c6532bffff",
@@ -240703,6 +240955,18 @@
     "hours_per_trip": 0.4975
   },
   {
+    "h3_index": "897b4c65e43ffff",
+    "year": 2026,
+    "fishing_hours": 0.5819,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0711,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.5819,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.5819
+  },
+  {
     "h3_index": "897b4c65e47ffff",
     "year": 2024,
     "fishing_hours": 4.4389,
@@ -240727,6 +240991,18 @@
     "hours_per_trip": 1.9966
   },
   {
+    "h3_index": "897b4c65e47ffff",
+    "year": 2026,
+    "fishing_hours": 0.1919,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0234,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1919,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1919
+  },
+  {
     "h3_index": "897b4c65e4bffff",
     "year": 2025,
     "fishing_hours": 0.4564,
@@ -240741,14 +241017,14 @@
   {
     "h3_index": "897b4c65e4bffff",
     "year": 2026,
-    "fishing_hours": 3.5831,
-    "unique_trips": 1,
-    "n_active_days": 2,
-    "avg_fidelity": 0.4652,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 1.7915,
-    "avg_visits_per_day": 0.5,
-    "hours_per_trip": 3.5831
+    "fishing_hours": 4.4331,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.2422,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 1.4777,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 1.4777
   },
   {
     "h3_index": "897b4c65e4fffff",
@@ -240775,6 +241051,18 @@
     "hours_per_trip": 0.4286
   },
   {
+    "h3_index": "897b4c65e4fffff",
+    "year": 2026,
+    "fishing_hours": 1.9161,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.234,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 1.9161,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 1.9161
+  },
+  {
     "h3_index": "897b4c65e53ffff",
     "year": 2025,
     "fishing_hours": 1.1492,
@@ -240785,6 +241073,18 @@
     "avg_hours_per_day": 0.5746,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.5746
+  },
+  {
+    "h3_index": "897b4c65e53ffff",
+    "year": 2026,
+    "fishing_hours": 0.1153,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0623,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1153,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1153
   },
   {
     "h3_index": "897b4c65e57ffff",
@@ -240825,14 +241125,14 @@
   {
     "h3_index": "897b4c65e5bffff",
     "year": 2026,
-    "fishing_hours": 0.8844,
-    "unique_trips": 1,
-    "n_active_days": 2,
-    "avg_fidelity": 0.1148,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.4422,
-    "avg_visits_per_day": 0.5,
-    "hours_per_trip": 0.8844
+    "fishing_hours": 1.5286,
+    "unique_trips": 2,
+    "n_active_days": 3,
+    "avg_fidelity": 0.2314,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.5095,
+    "avg_visits_per_day": 0.6667,
+    "hours_per_trip": 0.7643
   },
   {
     "h3_index": "897b4c65e63ffff",
@@ -265689,14 +265989,14 @@
   {
     "h3_index": "897b4c6e28bffff",
     "year": 2026,
-    "fishing_hours": 3.2367,
-    "unique_trips": 5,
-    "n_active_days": 4,
-    "avg_fidelity": 0.1836,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.8092,
-    "avg_visits_per_day": 1.25,
-    "hours_per_trip": 0.6473
+    "fishing_hours": 5.1208,
+    "unique_trips": 6,
+    "n_active_days": 6,
+    "avg_fidelity": 0.1914,
+    "constancy": 0.0165,
+    "avg_hours_per_day": 0.8535,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.8535
   },
   {
     "h3_index": "897b4c6e28fffff",
@@ -265953,14 +266253,14 @@
   {
     "h3_index": "897b4c6e2c7ffff",
     "year": 2026,
-    "fishing_hours": 0.1539,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.052,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.0769,
+    "fishing_hours": 1.9167,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.1064,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.6389,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0769
+    "hours_per_trip": 0.6389
   },
   {
     "h3_index": "897b4c6e2cfffff",
@@ -268473,14 +268773,14 @@
   {
     "h3_index": "897b4c6e667ffff",
     "year": 2026,
-    "fishing_hours": 1.4053,
-    "unique_trips": 5,
-    "n_active_days": 4,
-    "avg_fidelity": 0.1046,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.3513,
-    "avg_visits_per_day": 1.25,
-    "hours_per_trip": 0.2811
+    "fishing_hours": 2.6933,
+    "unique_trips": 7,
+    "n_active_days": 5,
+    "avg_fidelity": 0.1183,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 0.5387,
+    "avg_visits_per_day": 1.4,
+    "hours_per_trip": 0.3848
   },
   {
     "h3_index": "897b4c6e66fffff",
@@ -273141,14 +273441,14 @@
   {
     "h3_index": "897b4c6ed87ffff",
     "year": 2026,
-    "fishing_hours": 0.3269,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0424,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.3269,
+    "fishing_hours": 0.5978,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0944,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.2989,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3269
+    "hours_per_trip": 0.2989
   },
   {
     "h3_index": "897b4c6ed8bffff",
@@ -273333,14 +273633,14 @@
   {
     "h3_index": "897b4c6edb3ffff",
     "year": 2026,
-    "fishing_hours": 1.5911,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.2066,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 1.5911,
+    "fishing_hours": 1.6564,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.1073,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.8282,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 1.5911
+    "hours_per_trip": 0.8282
   },
   {
     "h3_index": "897b4c6edb7ffff",
@@ -273357,14 +273657,14 @@
   {
     "h3_index": "897b4c6edb7ffff",
     "year": 2026,
-    "fishing_hours": 0.0022,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0003,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.0022,
+    "fishing_hours": 0.3803,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0232,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.1901,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0022
+    "hours_per_trip": 0.1901
   },
   {
     "h3_index": "897b4c6edbbffff",
@@ -273377,6 +273677,18 @@
     "avg_hours_per_day": 1.0158,
     "avg_visits_per_day": 1,
     "hours_per_trip": 1.0158
+  },
+  {
+    "h3_index": "897b4c6edbbffff",
+    "year": 2026,
+    "fishing_hours": 0.0786,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0425,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0786,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0786
   },
   {
     "h3_index": "897b4c6edc3ffff",
@@ -295398,6 +295710,18 @@
     "hours_per_trip": 0.3086
   },
   {
+    "h3_index": "897b4e05d07ffff",
+    "year": 2026,
+    "fishing_hours": 0.04,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 1,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.04,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.04
+  },
+  {
     "h3_index": "897b4e05d37ffff",
     "year": 2025,
     "fishing_hours": 0.2522,
@@ -300870,6 +301194,18 @@
     "hours_per_trip": 0.1169
   },
   {
+    "h3_index": "897b4e2a2dbffff",
+    "year": 2026,
+    "fishing_hours": 0.1828,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0324,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1828,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1828
+  },
+  {
     "h3_index": "897b4e2a313ffff",
     "year": 2026,
     "fishing_hours": 0,
@@ -304136,14 +304472,14 @@
   {
     "h3_index": "897b4e2b5afffff",
     "year": 2026,
-    "fishing_hours": 0.0681,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0075,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.0681,
+    "fishing_hours": 0.6264,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0533,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.3132,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0681
+    "hours_per_trip": 0.3132
   },
   {
     "h3_index": "897b4e2b5b3ffff",
@@ -304244,14 +304580,14 @@
   {
     "h3_index": "897b4e2b5bbffff",
     "year": 2026,
-    "fishing_hours": 79.0111,
-    "unique_trips": 52,
-    "n_active_days": 46,
-    "avg_fidelity": 0.2254,
-    "constancy": 0.1264,
-    "avg_hours_per_day": 1.7176,
-    "avg_visits_per_day": 1.1304,
-    "hours_per_trip": 1.5194
+    "fishing_hours": 81.5314,
+    "unique_trips": 53,
+    "n_active_days": 47,
+    "avg_fidelity": 0.2296,
+    "constancy": 0.1291,
+    "avg_hours_per_day": 1.7347,
+    "avg_visits_per_day": 1.1277,
+    "hours_per_trip": 1.5383
   },
   {
     "h3_index": "897b4e2b5c3ffff",
@@ -307232,26 +307568,26 @@
   {
     "h3_index": "897b4e39c07ffff",
     "year": 2026,
-    "fishing_hours": 3.0364,
-    "unique_trips": 23,
-    "n_active_days": 21,
-    "avg_fidelity": 0.0388,
-    "constancy": 0.0577,
-    "avg_hours_per_day": 0.1446,
-    "avg_visits_per_day": 1.0952,
-    "hours_per_trip": 0.132
+    "fishing_hours": 5.3786,
+    "unique_trips": 24,
+    "n_active_days": 23,
+    "avg_fidelity": 0.0545,
+    "constancy": 0.0632,
+    "avg_hours_per_day": 0.2339,
+    "avg_visits_per_day": 1.0435,
+    "hours_per_trip": 0.2241
   },
   {
     "h3_index": "897b4e39c23ffff",
     "year": 2026,
-    "fishing_hours": 0.1719,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.4641,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.0573,
+    "fishing_hours": 0.4575,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.5127,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.1144,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0573
+    "hours_per_trip": 0.1144
   },
   {
     "h3_index": "897b4e39c2bffff",
@@ -307328,14 +307664,14 @@
   {
     "h3_index": "897b4e39c33ffff",
     "year": 2026,
-    "fishing_hours": 9.2803,
-    "unique_trips": 57,
-    "n_active_days": 45,
-    "avg_fidelity": 0.3025,
-    "constancy": 0.1236,
-    "avg_hours_per_day": 0.2062,
-    "avg_visits_per_day": 1.2667,
-    "hours_per_trip": 0.1628
+    "fishing_hours": 9.4197,
+    "unique_trips": 59,
+    "n_active_days": 47,
+    "avg_fidelity": 0.2967,
+    "constancy": 0.1291,
+    "avg_hours_per_day": 0.2004,
+    "avg_visits_per_day": 1.2553,
+    "hours_per_trip": 0.1597
   },
   {
     "h3_index": "897b4e39c37ffff",
@@ -307484,14 +307820,14 @@
   {
     "h3_index": "897b4e39cafffff",
     "year": 2026,
-    "fishing_hours": 1.2394,
-    "unique_trips": 21,
-    "n_active_days": 21,
-    "avg_fidelity": 0.4787,
-    "constancy": 0.0577,
-    "avg_hours_per_day": 0.059,
+    "fishing_hours": 1.2767,
+    "unique_trips": 22,
+    "n_active_days": 22,
+    "avg_fidelity": 0.4608,
+    "constancy": 0.0604,
+    "avg_hours_per_day": 0.058,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.059
+    "hours_per_trip": 0.058
   },
   {
     "h3_index": "897b4e39cb7ffff",
@@ -310915,14 +311251,14 @@
   {
     "h3_index": "897b4e652c3ffff",
     "year": 2026,
-    "fishing_hours": 0.9817,
-    "unique_trips": 23,
-    "n_active_days": 23,
-    "avg_fidelity": 0.0134,
-    "constancy": 0.0632,
-    "avg_hours_per_day": 0.0427,
+    "fishing_hours": 1.0286,
+    "unique_trips": 24,
+    "n_active_days": 24,
+    "avg_fidelity": 0.014,
+    "constancy": 0.0659,
+    "avg_hours_per_day": 0.0429,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0427
+    "hours_per_trip": 0.0429
   },
   {
     "h3_index": "897b4e652c7ffff",
@@ -310939,14 +311275,14 @@
   {
     "h3_index": "897b4e652c7ffff",
     "year": 2026,
-    "fishing_hours": 6.1125,
-    "unique_trips": 42,
-    "n_active_days": 37,
-    "avg_fidelity": 0.0263,
-    "constancy": 0.1016,
-    "avg_hours_per_day": 0.1652,
-    "avg_visits_per_day": 1.1351,
-    "hours_per_trip": 0.1455
+    "fishing_hours": 6.4172,
+    "unique_trips": 43,
+    "n_active_days": 38,
+    "avg_fidelity": 0.0296,
+    "constancy": 0.1044,
+    "avg_hours_per_day": 0.1689,
+    "avg_visits_per_day": 1.1316,
+    "hours_per_trip": 0.1492
   },
   {
     "h3_index": "897b4e652cbffff",
@@ -318042,14 +318378,14 @@
   {
     "h3_index": "897b4e6eba3ffff",
     "year": 2026,
-    "fishing_hours": 4.8508,
-    "unique_trips": 21,
-    "n_active_days": 21,
-    "avg_fidelity": 0.1006,
-    "constancy": 0.0577,
-    "avg_hours_per_day": 0.231,
+    "fishing_hours": 5.435,
+    "unique_trips": 22,
+    "n_active_days": 22,
+    "avg_fidelity": 0.1108,
+    "constancy": 0.0604,
+    "avg_hours_per_day": 0.247,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.231
+    "hours_per_trip": 0.247
   },
   {
     "h3_index": "897b4e6ebb3ffff",
@@ -318078,14 +318414,14 @@
   {
     "h3_index": "897b4e6ebb3ffff",
     "year": 2026,
-    "fishing_hours": 8.0542,
-    "unique_trips": 27,
-    "n_active_days": 29,
-    "avg_fidelity": 0.0698,
-    "constancy": 0.0797,
-    "avg_hours_per_day": 0.2777,
-    "avg_visits_per_day": 0.931,
-    "hours_per_trip": 0.2983
+    "fishing_hours": 8.4183,
+    "unique_trips": 28,
+    "n_active_days": 30,
+    "avg_fidelity": 0.0745,
+    "constancy": 0.0824,
+    "avg_hours_per_day": 0.2806,
+    "avg_visits_per_day": 0.9333,
+    "hours_per_trip": 0.3007
   },
   {
     "h3_index": "897b4e6ebbbffff",
@@ -318114,14 +318450,14 @@
   {
     "h3_index": "897b4e6ebbbffff",
     "year": 2026,
-    "fishing_hours": 4.4503,
-    "unique_trips": 12,
-    "n_active_days": 13,
-    "avg_fidelity": 0.1693,
-    "constancy": 0.0357,
-    "avg_hours_per_day": 0.3423,
-    "avg_visits_per_day": 0.9231,
-    "hours_per_trip": 0.3709
+    "fishing_hours": 4.9453,
+    "unique_trips": 13,
+    "n_active_days": 14,
+    "avg_fidelity": 0.1775,
+    "constancy": 0.0385,
+    "avg_hours_per_day": 0.3532,
+    "avg_visits_per_day": 0.9286,
+    "hours_per_trip": 0.3804
   },
   {
     "h3_index": "897b4e6ed0bffff",
@@ -318846,26 +319182,26 @@
   {
     "h3_index": "897b4e74343ffff",
     "year": 2026,
-    "fishing_hours": 4.4436,
-    "unique_trips": 37,
-    "n_active_days": 33,
-    "avg_fidelity": 0.0179,
-    "constancy": 0.0907,
-    "avg_hours_per_day": 0.1347,
-    "avg_visits_per_day": 1.1212,
-    "hours_per_trip": 0.1201
+    "fishing_hours": 4.5925,
+    "unique_trips": 38,
+    "n_active_days": 34,
+    "avg_fidelity": 0.0193,
+    "constancy": 0.0934,
+    "avg_hours_per_day": 0.1351,
+    "avg_visits_per_day": 1.1176,
+    "hours_per_trip": 0.1209
   },
   {
     "h3_index": "897b4e74347ffff",
     "year": 2026,
-    "fishing_hours": 2.9197,
-    "unique_trips": 14,
-    "n_active_days": 16,
-    "avg_fidelity": 0.0295,
-    "constancy": 0.044,
-    "avg_hours_per_day": 0.1825,
-    "avg_visits_per_day": 0.875,
-    "hours_per_trip": 0.2086
+    "fishing_hours": 3.1156,
+    "unique_trips": 15,
+    "n_active_days": 17,
+    "avg_fidelity": 0.0337,
+    "constancy": 0.0467,
+    "avg_hours_per_day": 0.1833,
+    "avg_visits_per_day": 0.8824,
+    "hours_per_trip": 0.2077
   },
   {
     "h3_index": "897b4e74353ffff",
@@ -318882,14 +319218,14 @@
   {
     "h3_index": "897b4e74353ffff",
     "year": 2026,
-    "fishing_hours": 0.4367,
-    "unique_trips": 19,
-    "n_active_days": 18,
-    "avg_fidelity": 0.0031,
-    "constancy": 0.0495,
-    "avg_hours_per_day": 0.0243,
-    "avg_visits_per_day": 1.0556,
-    "hours_per_trip": 0.023
+    "fishing_hours": 0.4403,
+    "unique_trips": 20,
+    "n_active_days": 19,
+    "avg_fidelity": 0.003,
+    "constancy": 0.0522,
+    "avg_hours_per_day": 0.0232,
+    "avg_visits_per_day": 1.0526,
+    "hours_per_trip": 0.022
   },
   {
     "h3_index": "897b4e74357ffff",
@@ -318918,14 +319254,50 @@
   {
     "h3_index": "897b4e7435bffff",
     "year": 2026,
-    "fishing_hours": 3.6136,
-    "unique_trips": 35,
-    "n_active_days": 33,
-    "avg_fidelity": 0.0156,
-    "constancy": 0.0907,
-    "avg_hours_per_day": 0.1095,
-    "avg_visits_per_day": 1.0606,
-    "hours_per_trip": 0.1032
+    "fishing_hours": 3.6683,
+    "unique_trips": 36,
+    "n_active_days": 34,
+    "avg_fidelity": 0.0158,
+    "constancy": 0.0934,
+    "avg_hours_per_day": 0.1079,
+    "avg_visits_per_day": 1.0588,
+    "hours_per_trip": 0.1019
+  },
+  {
+    "h3_index": "897b4e74363ffff",
+    "year": 2026,
+    "fishing_hours": 0.2131,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.1014,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.2131,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.2131
+  },
+  {
+    "h3_index": "897b4e7436bffff",
+    "year": 2026,
+    "fishing_hours": 0.0322,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0153,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0322,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0322
+  },
+  {
+    "h3_index": "897b4e7436fffff",
+    "year": 2026,
+    "fishing_hours": 1.3889,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.6611,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 1.3889,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 1.3889
   },
   {
     "h3_index": "897b4e74373ffff",
@@ -323236,6 +323608,18 @@
     "hours_per_trip": 0.4369
   },
   {
+    "h3_index": "897b4e75dd3ffff",
+    "year": 2026,
+    "fishing_hours": 0.0636,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0303,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0636,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0636
+  },
+  {
     "h3_index": "897b4e76937ffff",
     "year": 2026,
     "fishing_hours": 0.0772,
@@ -325170,14 +325554,14 @@
   {
     "h3_index": "897b4ea451bffff",
     "year": 2026,
-    "fishing_hours": 0.7219,
-    "unique_trips": 8,
-    "n_active_days": 7,
-    "avg_fidelity": 0.0114,
-    "constancy": 0.0192,
-    "avg_hours_per_day": 0.1031,
-    "avg_visits_per_day": 1.1429,
-    "hours_per_trip": 0.0902
+    "fishing_hours": 0.7247,
+    "unique_trips": 9,
+    "n_active_days": 8,
+    "avg_fidelity": 0.0103,
+    "constancy": 0.022,
+    "avg_hours_per_day": 0.0906,
+    "avg_visits_per_day": 1.125,
+    "hours_per_trip": 0.0805
   },
   {
     "h3_index": "897b4ea453bffff",
@@ -325230,14 +325614,14 @@
   {
     "h3_index": "897b4ea4563ffff",
     "year": 2026,
-    "fishing_hours": 6.6781,
-    "unique_trips": 12,
-    "n_active_days": 11,
-    "avg_fidelity": 0.0607,
-    "constancy": 0.0302,
-    "avg_hours_per_day": 0.6071,
-    "avg_visits_per_day": 1.0909,
-    "hours_per_trip": 0.5565
+    "fishing_hours": 6.7536,
+    "unique_trips": 13,
+    "n_active_days": 12,
+    "avg_fidelity": 0.0578,
+    "constancy": 0.033,
+    "avg_hours_per_day": 0.5628,
+    "avg_visits_per_day": 1.0833,
+    "hours_per_trip": 0.5195
   },
   {
     "h3_index": "897b4ea4567ffff",
@@ -325290,14 +325674,26 @@
   {
     "h3_index": "897b4ea4573ffff",
     "year": 2026,
-    "fishing_hours": 2.6778,
-    "unique_trips": 8,
-    "n_active_days": 7,
-    "avg_fidelity": 0.0462,
-    "constancy": 0.0192,
-    "avg_hours_per_day": 0.3825,
-    "avg_visits_per_day": 1.1429,
-    "hours_per_trip": 0.3347
+    "fishing_hours": 2.84,
+    "unique_trips": 9,
+    "n_active_days": 8,
+    "avg_fidelity": 0.0464,
+    "constancy": 0.022,
+    "avg_hours_per_day": 0.355,
+    "avg_visits_per_day": 1.125,
+    "hours_per_trip": 0.3156
+  },
+  {
+    "h3_index": "897b4ea4577ffff",
+    "year": 2026,
+    "fishing_hours": 0.1492,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0444,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1492,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1492
   },
   {
     "h3_index": "897b4ea457bffff",
@@ -325386,26 +325782,26 @@
   {
     "h3_index": "897b4ea45c3ffff",
     "year": 2026,
-    "fishing_hours": 6.9733,
-    "unique_trips": 14,
-    "n_active_days": 14,
-    "avg_fidelity": 0.0618,
-    "constancy": 0.0385,
-    "avg_hours_per_day": 0.4981,
+    "fishing_hours": 7.4631,
+    "unique_trips": 15,
+    "n_active_days": 15,
+    "avg_fidelity": 0.0674,
+    "constancy": 0.0412,
+    "avg_hours_per_day": 0.4975,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.4981
+    "hours_per_trip": 0.4975
   },
   {
     "h3_index": "897b4ea45c7ffff",
     "year": 2026,
-    "fishing_hours": 2.8681,
-    "unique_trips": 14,
-    "n_active_days": 13,
+    "fishing_hours": 3.0031,
+    "unique_trips": 15,
+    "n_active_days": 14,
     "avg_fidelity": 0.0398,
-    "constancy": 0.0357,
-    "avg_hours_per_day": 0.2206,
-    "avg_visits_per_day": 1.0769,
-    "hours_per_trip": 0.2049
+    "constancy": 0.0385,
+    "avg_hours_per_day": 0.2145,
+    "avg_visits_per_day": 1.0714,
+    "hours_per_trip": 0.2002
   },
   {
     "h3_index": "897b4ea45cbffff",
@@ -325422,26 +325818,26 @@
   {
     "h3_index": "897b4ea45cfffff",
     "year": 2026,
-    "fishing_hours": 10.6956,
-    "unique_trips": 19,
-    "n_active_days": 18,
-    "avg_fidelity": 0.1475,
-    "constancy": 0.0495,
-    "avg_hours_per_day": 0.5942,
-    "avg_visits_per_day": 1.0556,
-    "hours_per_trip": 0.5629
+    "fishing_hours": 11.1044,
+    "unique_trips": 20,
+    "n_active_days": 19,
+    "avg_fidelity": 0.1462,
+    "constancy": 0.0522,
+    "avg_hours_per_day": 0.5844,
+    "avg_visits_per_day": 1.0526,
+    "hours_per_trip": 0.5552
   },
   {
     "h3_index": "897b4ea45dbffff",
     "year": 2026,
-    "fishing_hours": 1.3789,
-    "unique_trips": 7,
-    "n_active_days": 7,
-    "avg_fidelity": 0.0246,
-    "constancy": 0.0192,
-    "avg_hours_per_day": 0.197,
+    "fishing_hours": 1.5125,
+    "unique_trips": 8,
+    "n_active_days": 8,
+    "avg_fidelity": 0.0265,
+    "constancy": 0.022,
+    "avg_hours_per_day": 0.1891,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.197
+    "hours_per_trip": 0.1891
   },
   {
     "h3_index": "897b4ea460fffff",
@@ -328446,14 +328842,14 @@
   {
     "h3_index": "897b4ea68cbffff",
     "year": 2026,
-    "fishing_hours": 0.7053,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.055,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.2351,
+    "fishing_hours": 0.7206,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0424,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.1801,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2351
+    "hours_per_trip": 0.1801
   },
   {
     "h3_index": "897b4ea68cfffff",
@@ -328470,14 +328866,14 @@
   {
     "h3_index": "897b4ea68d3ffff",
     "year": 2026,
-    "fishing_hours": 1.6422,
-    "unique_trips": 7,
-    "n_active_days": 7,
-    "avg_fidelity": 0.0434,
-    "constancy": 0.0192,
-    "avg_hours_per_day": 0.2346,
+    "fishing_hours": 1.9289,
+    "unique_trips": 8,
+    "n_active_days": 8,
+    "avg_fidelity": 0.0487,
+    "constancy": 0.022,
+    "avg_hours_per_day": 0.2411,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2346
+    "hours_per_trip": 0.2411
   },
   {
     "h3_index": "897b4ea68d7ffff",
@@ -328506,26 +328902,26 @@
   {
     "h3_index": "897b4ea68dbffff",
     "year": 2026,
-    "fishing_hours": 2.1553,
-    "unique_trips": 6,
-    "n_active_days": 6,
-    "avg_fidelity": 0.0798,
-    "constancy": 0.0165,
-    "avg_hours_per_day": 0.3592,
+    "fishing_hours": 2.2886,
+    "unique_trips": 7,
+    "n_active_days": 7,
+    "avg_fidelity": 0.0741,
+    "constancy": 0.0192,
+    "avg_hours_per_day": 0.3269,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3592
+    "hours_per_trip": 0.3269
   },
   {
     "h3_index": "897b4ea6a03ffff",
     "year": 2026,
-    "fishing_hours": 0.6717,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0446,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.2239,
+    "fishing_hours": 0.7092,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0362,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.1773,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2239
+    "hours_per_trip": 0.1773
   },
   {
     "h3_index": "897b4ea6a0bffff",
@@ -328554,14 +328950,14 @@
   {
     "h3_index": "897b4ea6a13ffff",
     "year": 2026,
-    "fishing_hours": 0.6267,
-    "unique_trips": 4,
-    "n_active_days": 4,
-    "avg_fidelity": 0.0294,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.1567,
+    "fishing_hours": 0.6975,
+    "unique_trips": 5,
+    "n_active_days": 5,
+    "avg_fidelity": 0.0278,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 0.1395,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1567
+    "hours_per_trip": 0.1395
   },
   {
     "h3_index": "897b4ea6a17ffff",
@@ -328578,14 +328974,38 @@
   {
     "h3_index": "897b4ea6a1bffff",
     "year": 2026,
-    "fishing_hours": 0.0717,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0781,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.0358,
+    "fishing_hours": 0.095,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0544,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.0317,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0358
+    "hours_per_trip": 0.0317
+  },
+  {
+    "h3_index": "897b4ea6a4bffff",
+    "year": 2026,
+    "fishing_hours": 0.0636,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.019,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0636,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0636
+  },
+  {
+    "h3_index": "897b4ea6a5bffff",
+    "year": 2026,
+    "fishing_hours": 0.2125,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0633,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.2125,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.2125
   },
   {
     "h3_index": "897b4ea6a63ffff",
@@ -328614,14 +329034,14 @@
   {
     "h3_index": "897b4ea6a6bffff",
     "year": 2026,
-    "fishing_hours": 1.8308,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0977,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.6103,
+    "fishing_hours": 1.8789,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0769,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.4697,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.6103
+    "hours_per_trip": 0.4697
   },
   {
     "h3_index": "897b4ea6a73ffff",
@@ -328674,14 +329094,14 @@
   {
     "h3_index": "897b4ea6a8fffff",
     "year": 2026,
-    "fishing_hours": 1.2881,
-    "unique_trips": 5,
-    "n_active_days": 5,
-    "avg_fidelity": 0.043,
-    "constancy": 0.0137,
-    "avg_hours_per_day": 0.2576,
+    "fishing_hours": 2.0953,
+    "unique_trips": 6,
+    "n_active_days": 6,
+    "avg_fidelity": 0.0759,
+    "constancy": 0.0165,
+    "avg_hours_per_day": 0.3492,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2576
+    "hours_per_trip": 0.3492
   },
   {
     "h3_index": "897b4ea6a97ffff",
@@ -328698,14 +329118,14 @@
   {
     "h3_index": "897b4ea6c07ffff",
     "year": 2026,
-    "fishing_hours": 0.9469,
-    "unique_trips": 7,
-    "n_active_days": 4,
-    "avg_fidelity": 0.0189,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.2367,
-    "avg_visits_per_day": 1.75,
-    "hours_per_trip": 0.1353
+    "fishing_hours": 0.9536,
+    "unique_trips": 8,
+    "n_active_days": 5,
+    "avg_fidelity": 0.0168,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 0.1907,
+    "avg_visits_per_day": 1.6,
+    "hours_per_trip": 0.1192
   },
   {
     "h3_index": "897b4ea6c0fffff",
@@ -328782,14 +329202,14 @@
   {
     "h3_index": "897b4ea6c33ffff",
     "year": 2026,
-    "fishing_hours": 0.7719,
-    "unique_trips": 24,
-    "n_active_days": 24,
-    "avg_fidelity": 0.0055,
-    "constancy": 0.0659,
-    "avg_hours_per_day": 0.0322,
+    "fishing_hours": 0.7789,
+    "unique_trips": 25,
+    "n_active_days": 25,
+    "avg_fidelity": 0.0054,
+    "constancy": 0.0687,
+    "avg_hours_per_day": 0.0312,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0322
+    "hours_per_trip": 0.0312
   },
   {
     "h3_index": "897b4ea6c3bffff",
@@ -328902,14 +329322,14 @@
   {
     "h3_index": "897b4ea6c6bffff",
     "year": 2026,
-    "fishing_hours": 0.9928,
-    "unique_trips": 7,
-    "n_active_days": 7,
-    "avg_fidelity": 0.0228,
-    "constancy": 0.0192,
-    "avg_hours_per_day": 0.1418,
+    "fishing_hours": 1.0411,
+    "unique_trips": 8,
+    "n_active_days": 8,
+    "avg_fidelity": 0.0218,
+    "constancy": 0.022,
+    "avg_hours_per_day": 0.1301,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1418
+    "hours_per_trip": 0.1301
   },
   {
     "h3_index": "897b4ea6c6fffff",
@@ -329082,14 +329502,14 @@
   {
     "h3_index": "897b4ea6cabffff",
     "year": 2026,
-    "fishing_hours": 0.8989,
-    "unique_trips": 4,
-    "n_active_days": 4,
-    "avg_fidelity": 0.2271,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.2247,
+    "fishing_hours": 0.9375,
+    "unique_trips": 5,
+    "n_active_days": 5,
+    "avg_fidelity": 0.184,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 0.1875,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2247
+    "hours_per_trip": 0.1875
   },
   {
     "h3_index": "897b4ea6cafffff",
@@ -360644,7 +361064,7 @@
     "fishing_hours": 1.4103,
     "unique_trips": 2,
     "n_active_days": 2,
-    "avg_fidelity": 0.2512,
+    "avg_fidelity": 0.2312,
     "constancy": 0.0055,
     "avg_hours_per_day": 0.7051,
     "avg_visits_per_day": 1,
@@ -360920,7 +361340,7 @@
     "fishing_hours": 5.6331,
     "unique_trips": 16,
     "n_active_days": 16,
-    "avg_fidelity": 0.1335,
+    "avg_fidelity": 0.1311,
     "constancy": 0.044,
     "avg_hours_per_day": 0.3521,
     "avg_visits_per_day": 1,
@@ -360989,14 +361409,14 @@
   {
     "h3_index": "897b5984db3ffff",
     "year": 2026,
-    "fishing_hours": 20.4008,
+    "fishing_hours": 20.3814,
     "unique_trips": 36,
     "n_active_days": 36,
-    "avg_fidelity": 0.3158,
+    "avg_fidelity": 0.3161,
     "constancy": 0.0989,
-    "avg_hours_per_day": 0.5667,
+    "avg_hours_per_day": 0.5661,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.5667
+    "hours_per_trip": 0.5661
   },
   {
     "h3_index": "897b5984dbbffff",
@@ -361016,7 +361436,7 @@
     "fishing_hours": 8.5208,
     "unique_trips": 32,
     "n_active_days": 32,
-    "avg_fidelity": 0.1488,
+    "avg_fidelity": 0.1494,
     "constancy": 0.0879,
     "avg_hours_per_day": 0.2663,
     "avg_visits_per_day": 1,
@@ -361064,7 +361484,7 @@
     "fishing_hours": 4.5153,
     "unique_trips": 5,
     "n_active_days": 5,
-    "avg_fidelity": 0.2245,
+    "avg_fidelity": 0.2146,
     "constancy": 0.0137,
     "avg_hours_per_day": 0.9031,
     "avg_visits_per_day": 1,
@@ -361112,7 +361532,7 @@
     "fishing_hours": 3.6764,
     "unique_trips": 4,
     "n_active_days": 4,
-    "avg_fidelity": 0.2263,
+    "avg_fidelity": 0.2188,
     "constancy": 0.011,
     "avg_hours_per_day": 0.9191,
     "avg_visits_per_day": 1,
@@ -365657,14 +366077,14 @@
   {
     "h3_index": "897b59b2513ffff",
     "year": 2026,
-    "fishing_hours": 5.7283,
+    "fishing_hours": 5.7064,
     "unique_trips": 49,
     "n_active_days": 43,
-    "avg_fidelity": 0.036,
+    "avg_fidelity": 0.0359,
     "constancy": 0.1181,
-    "avg_hours_per_day": 0.1332,
+    "avg_hours_per_day": 0.1327,
     "avg_visits_per_day": 1.1395,
-    "hours_per_trip": 0.1169
+    "hours_per_trip": 0.1165
   },
   {
     "h3_index": "897b59b2517ffff",
@@ -365705,14 +366125,14 @@
   {
     "h3_index": "897b59b258bffff",
     "year": 2026,
-    "fishing_hours": 82.4539,
-    "unique_trips": 258,
-    "n_active_days": 172,
-    "avg_fidelity": 0.1383,
-    "constancy": 0.4725,
-    "avg_hours_per_day": 0.4794,
-    "avg_visits_per_day": 1.5,
-    "hours_per_trip": 0.3196
+    "fishing_hours": 82.4978,
+    "unique_trips": 257,
+    "n_active_days": 173,
+    "avg_fidelity": 0.1386,
+    "constancy": 0.4753,
+    "avg_hours_per_day": 0.4769,
+    "avg_visits_per_day": 1.4855,
+    "hours_per_trip": 0.321
   },
   {
     "h3_index": "897b59b258fffff",
@@ -365777,14 +366197,14 @@
   {
     "h3_index": "897b59b25c7ffff",
     "year": 2026,
-    "fishing_hours": 7.7106,
-    "unique_trips": 45,
-    "n_active_days": 43,
-    "avg_fidelity": 0.041,
-    "constancy": 0.1181,
-    "avg_hours_per_day": 0.1793,
-    "avg_visits_per_day": 1.0465,
-    "hours_per_trip": 0.1713
+    "fishing_hours": 7.7025,
+    "unique_trips": 44,
+    "n_active_days": 42,
+    "avg_fidelity": 0.0418,
+    "constancy": 0.1154,
+    "avg_hours_per_day": 0.1834,
+    "avg_visits_per_day": 1.0476,
+    "hours_per_trip": 0.1751
   },
   {
     "h3_index": "897b59b25cbffff",
@@ -366605,14 +367025,14 @@
   {
     "h3_index": "897b59b364bffff",
     "year": 2026,
-    "fishing_hours": 0.1108,
+    "fishing_hours": 0.3608,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.0841,
+    "avg_fidelity": 0.2273,
     "constancy": 0.0027,
-    "avg_hours_per_day": 0.1108,
+    "avg_hours_per_day": 0.3608,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1108
+    "hours_per_trip": 0.3608
   },
   {
     "h3_index": "897b59b364fffff",
@@ -366656,7 +367076,7 @@
     "fishing_hours": 2.4353,
     "unique_trips": 6,
     "n_active_days": 6,
-    "avg_fidelity": 0.3032,
+    "avg_fidelity": 0.3061,
     "constancy": 0.0165,
     "avg_hours_per_day": 0.4059,
     "avg_visits_per_day": 1,
@@ -366692,7 +367112,7 @@
     "fishing_hours": 4.5656,
     "unique_trips": 10,
     "n_active_days": 10,
-    "avg_fidelity": 0.1552,
+    "avg_fidelity": 0.1547,
     "constancy": 0.0275,
     "avg_hours_per_day": 0.4566,
     "avg_visits_per_day": 1,
@@ -375809,14 +376229,14 @@
   {
     "h3_index": "897b5b0a8dbffff",
     "year": 2026,
-    "fishing_hours": 14.0225,
-    "unique_trips": 55,
-    "n_active_days": 55,
-    "avg_fidelity": 0.1666,
-    "constancy": 0.1511,
-    "avg_hours_per_day": 0.255,
+    "fishing_hours": 14.4208,
+    "unique_trips": 56,
+    "n_active_days": 56,
+    "avg_fidelity": 0.1658,
+    "constancy": 0.1538,
+    "avg_hours_per_day": 0.2575,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.255
+    "hours_per_trip": 0.2575
   },
   {
     "h3_index": "897b5b0a917ffff",
@@ -376049,14 +376469,14 @@
   {
     "h3_index": "897b5b0aa9bffff",
     "year": 2026,
-    "fishing_hours": 30.6258,
-    "unique_trips": 76,
-    "n_active_days": 71,
-    "avg_fidelity": 0.2742,
-    "constancy": 0.1951,
-    "avg_hours_per_day": 0.4313,
-    "avg_visits_per_day": 1.0704,
-    "hours_per_trip": 0.403
+    "fishing_hours": 31.5783,
+    "unique_trips": 78,
+    "n_active_days": 73,
+    "avg_fidelity": 0.2688,
+    "constancy": 0.2005,
+    "avg_hours_per_day": 0.4326,
+    "avg_visits_per_day": 1.0685,
+    "hours_per_trip": 0.4049
   },
   {
     "h3_index": "897b5b0aaabffff",
@@ -376230,13 +376650,13 @@
     "h3_index": "897b5b0ac3bffff",
     "year": 2026,
     "fishing_hours": 1.9356,
-    "unique_trips": 10,
-    "n_active_days": 10,
-    "avg_fidelity": 0.1328,
-    "constancy": 0.0275,
-    "avg_hours_per_day": 0.1936,
+    "unique_trips": 11,
+    "n_active_days": 11,
+    "avg_fidelity": 0.1207,
+    "constancy": 0.0302,
+    "avg_hours_per_day": 0.176,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1936
+    "hours_per_trip": 0.176
   },
   {
     "h3_index": "897b5b0ac43ffff",
@@ -376349,14 +376769,14 @@
   {
     "h3_index": "897b5b0ac63ffff",
     "year": 2026,
-    "fishing_hours": 3.1681,
-    "unique_trips": 14,
-    "n_active_days": 14,
-    "avg_fidelity": 0.1589,
-    "constancy": 0.0385,
-    "avg_hours_per_day": 0.2263,
+    "fishing_hours": 3.3683,
+    "unique_trips": 15,
+    "n_active_days": 15,
+    "avg_fidelity": 0.1524,
+    "constancy": 0.0412,
+    "avg_hours_per_day": 0.2246,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2263
+    "hours_per_trip": 0.2246
   },
   {
     "h3_index": "897b5b0ac67ffff",
@@ -376445,14 +376865,14 @@
   {
     "h3_index": "897b5b0ac73ffff",
     "year": 2026,
-    "fishing_hours": 0.0761,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0267,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.0254,
+    "fishing_hours": 0.2297,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0317,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.0574,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0254
+    "hours_per_trip": 0.0574
   },
   {
     "h3_index": "897b5b0ac77ffff",
@@ -376469,14 +376889,14 @@
   {
     "h3_index": "897b5b0ac77ffff",
     "year": 2026,
-    "fishing_hours": 7.4331,
-    "unique_trips": 13,
-    "n_active_days": 13,
-    "avg_fidelity": 0.457,
-    "constancy": 0.0357,
-    "avg_hours_per_day": 0.5718,
+    "fishing_hours": 7.7183,
+    "unique_trips": 14,
+    "n_active_days": 14,
+    "avg_fidelity": 0.4305,
+    "constancy": 0.0385,
+    "avg_hours_per_day": 0.5513,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.5718
+    "hours_per_trip": 0.5513
   },
   {
     "h3_index": "897b5b0ac7bffff",
@@ -376901,14 +377321,14 @@
   {
     "h3_index": "897b5b0ae33ffff",
     "year": 2026,
-    "fishing_hours": 15.0425,
-    "unique_trips": 70,
-    "n_active_days": 65,
-    "avg_fidelity": 0.2147,
-    "constancy": 0.1786,
-    "avg_hours_per_day": 0.2314,
-    "avg_visits_per_day": 1.0769,
-    "hours_per_trip": 0.2149
+    "fishing_hours": 15.0575,
+    "unique_trips": 71,
+    "n_active_days": 66,
+    "avg_fidelity": 0.2117,
+    "constancy": 0.1813,
+    "avg_hours_per_day": 0.2281,
+    "avg_visits_per_day": 1.0758,
+    "hours_per_trip": 0.2121
   },
   {
     "h3_index": "897b5b0ae37ffff",
@@ -376925,14 +377345,14 @@
   {
     "h3_index": "897b5b0ae37ffff",
     "year": 2026,
-    "fishing_hours": 7.1011,
-    "unique_trips": 30,
-    "n_active_days": 28,
-    "avg_fidelity": 0.2455,
-    "constancy": 0.0769,
-    "avg_hours_per_day": 0.2536,
-    "avg_visits_per_day": 1.0714,
-    "hours_per_trip": 0.2367
+    "fishing_hours": 7.55,
+    "unique_trips": 31,
+    "n_active_days": 29,
+    "avg_fidelity": 0.242,
+    "constancy": 0.0797,
+    "avg_hours_per_day": 0.2603,
+    "avg_visits_per_day": 1.069,
+    "hours_per_trip": 0.2435
   },
   {
     "h3_index": "897b5b0ae3bffff",
@@ -377225,14 +377645,14 @@
   {
     "h3_index": "897b5b0aea3ffff",
     "year": 2026,
-    "fishing_hours": 2.1153,
-    "unique_trips": 17,
-    "n_active_days": 17,
-    "avg_fidelity": 0.0821,
-    "constancy": 0.0467,
-    "avg_hours_per_day": 0.1244,
+    "fishing_hours": 2.6486,
+    "unique_trips": 18,
+    "n_active_days": 18,
+    "avg_fidelity": 0.0866,
+    "constancy": 0.0495,
+    "avg_hours_per_day": 0.1471,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1244
+    "hours_per_trip": 0.1471
   },
   {
     "h3_index": "897b5b0aea7ffff",
@@ -377249,14 +377669,14 @@
   {
     "h3_index": "897b5b0aea7ffff",
     "year": 2026,
-    "fishing_hours": 16.7494,
-    "unique_trips": 46,
-    "n_active_days": 46,
-    "avg_fidelity": 0.1937,
-    "constancy": 0.1264,
-    "avg_hours_per_day": 0.3641,
+    "fishing_hours": 17.1928,
+    "unique_trips": 47,
+    "n_active_days": 47,
+    "avg_fidelity": 0.1924,
+    "constancy": 0.1291,
+    "avg_hours_per_day": 0.3658,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3641
+    "hours_per_trip": 0.3658
   },
   {
     "h3_index": "897b5b0aeabffff",
@@ -377273,14 +377693,14 @@
   {
     "h3_index": "897b5b0aeabffff",
     "year": 2026,
-    "fishing_hours": 0.8558,
-    "unique_trips": 9,
-    "n_active_days": 9,
-    "avg_fidelity": 0.0728,
-    "constancy": 0.0247,
-    "avg_hours_per_day": 0.0951,
+    "fishing_hours": 0.8875,
+    "unique_trips": 10,
+    "n_active_days": 10,
+    "avg_fidelity": 0.0665,
+    "constancy": 0.0275,
+    "avg_hours_per_day": 0.0888,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0951
+    "hours_per_trip": 0.0888
   },
   {
     "h3_index": "897b5b0aeafffff",
@@ -377297,14 +377717,14 @@
   {
     "h3_index": "897b5b0aeafffff",
     "year": 2026,
-    "fishing_hours": 5.1831,
-    "unique_trips": 39,
-    "n_active_days": 37,
-    "avg_fidelity": 0.0928,
-    "constancy": 0.1016,
-    "avg_hours_per_day": 0.1401,
-    "avg_visits_per_day": 1.0541,
-    "hours_per_trip": 0.1329
+    "fishing_hours": 5.9533,
+    "unique_trips": 40,
+    "n_active_days": 38,
+    "avg_fidelity": 0.0963,
+    "constancy": 0.1044,
+    "avg_hours_per_day": 0.1567,
+    "avg_visits_per_day": 1.0526,
+    "hours_per_trip": 0.1488
   },
   {
     "h3_index": "897b5b0aeb3ffff",
@@ -379299,6 +379719,18 @@
     "hours_per_trip": 0.4292
   },
   {
+    "h3_index": "897b5b18843ffff",
+    "year": 2026,
+    "fishing_hours": 0.0347,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.003,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0347,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0347
+  },
+  {
     "h3_index": "897b5b1884bffff",
     "year": 2026,
     "fishing_hours": 0.0578,
@@ -379313,26 +379745,26 @@
   {
     "h3_index": "897b5b18853ffff",
     "year": 2026,
-    "fishing_hours": 5.5342,
-    "unique_trips": 2,
-    "n_active_days": 3,
-    "avg_fidelity": 0.3968,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 1.8447,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 2.7671
+    "fishing_hours": 7.1256,
+    "unique_trips": 3,
+    "n_active_days": 4,
+    "avg_fidelity": 0.3107,
+    "constancy": 0.011,
+    "avg_hours_per_day": 1.7814,
+    "avg_visits_per_day": 0.75,
+    "hours_per_trip": 2.3752
   },
   {
     "h3_index": "897b5b1885bffff",
     "year": 2026,
-    "fishing_hours": 3.8156,
-    "unique_trips": 4,
-    "n_active_days": 5,
-    "avg_fidelity": 0.144,
-    "constancy": 0.0137,
-    "avg_hours_per_day": 0.7631,
-    "avg_visits_per_day": 0.8,
-    "hours_per_trip": 0.9539
+    "fishing_hours": 5.3728,
+    "unique_trips": 5,
+    "n_active_days": 7,
+    "avg_fidelity": 0.1423,
+    "constancy": 0.0192,
+    "avg_hours_per_day": 0.7675,
+    "avg_visits_per_day": 0.7143,
+    "hours_per_trip": 1.0746
   },
   {
     "h3_index": "897b5b188a3ffff",
@@ -379625,14 +380057,14 @@
   {
     "h3_index": "897b5b18a83ffff",
     "year": 2026,
-    "fishing_hours": 4.8861,
-    "unique_trips": 5,
-    "n_active_days": 7,
-    "avg_fidelity": 0.0839,
-    "constancy": 0.0192,
-    "avg_hours_per_day": 0.698,
-    "avg_visits_per_day": 0.7143,
-    "hours_per_trip": 0.9772
+    "fishing_hours": 5.915,
+    "unique_trips": 6,
+    "n_active_days": 8,
+    "avg_fidelity": 0.0848,
+    "constancy": 0.022,
+    "avg_hours_per_day": 0.7394,
+    "avg_visits_per_day": 0.75,
+    "hours_per_trip": 0.9858
   },
   {
     "h3_index": "897b5b18a87ffff",
@@ -379709,14 +380141,14 @@
   {
     "h3_index": "897b5b18a93ffff",
     "year": 2026,
-    "fishing_hours": 1.6489,
-    "unique_trips": 4,
-    "n_active_days": 6,
-    "avg_fidelity": 0.0588,
-    "constancy": 0.0165,
-    "avg_hours_per_day": 0.2748,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 0.4122
+    "fishing_hours": 2.1644,
+    "unique_trips": 5,
+    "n_active_days": 7,
+    "avg_fidelity": 0.056,
+    "constancy": 0.0192,
+    "avg_hours_per_day": 0.3092,
+    "avg_visits_per_day": 0.7143,
+    "hours_per_trip": 0.4329
   },
   {
     "h3_index": "897b5b18a97ffff",
@@ -380117,14 +380549,14 @@
   {
     "h3_index": "897b5b18e2fffff",
     "year": 2026,
-    "fishing_hours": 4.0847,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.2065,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 1.3616,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 1.3616
+    "fishing_hours": 10.1686,
+    "unique_trips": 4,
+    "n_active_days": 5,
+    "avg_fidelity": 0.2873,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 2.0337,
+    "avg_visits_per_day": 0.8,
+    "hours_per_trip": 2.5422
   },
   {
     "h3_index": "897b5b18e43ffff",
@@ -420652,14 +421084,14 @@
   {
     "h3_index": "897b5bc2a03ffff",
     "year": 2026,
-    "fishing_hours": 2.8972,
-    "unique_trips": 5,
-    "n_active_days": 5,
-    "avg_fidelity": 0.148,
-    "constancy": 0.0137,
-    "avg_hours_per_day": 0.5794,
+    "fishing_hours": 3.2822,
+    "unique_trips": 6,
+    "n_active_days": 6,
+    "avg_fidelity": 0.1486,
+    "constancy": 0.0165,
+    "avg_hours_per_day": 0.547,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.5794
+    "hours_per_trip": 0.547
   },
   {
     "h3_index": "897b5bc2a07ffff",
@@ -420676,14 +421108,14 @@
   {
     "h3_index": "897b5bc2a07ffff",
     "year": 2026,
-    "fishing_hours": 0.7175,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.095,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.3588,
+    "fishing_hours": 0.9856,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0986,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.3285,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3588
+    "hours_per_trip": 0.3285
   },
   {
     "h3_index": "897b5bc2a0bffff",
@@ -420700,14 +421132,14 @@
   {
     "h3_index": "897b5bc2a0bffff",
     "year": 2026,
-    "fishing_hours": 38.7261,
-    "unique_trips": 16,
-    "n_active_days": 16,
-    "avg_fidelity": 0.4134,
-    "constancy": 0.044,
-    "avg_hours_per_day": 2.4204,
+    "fishing_hours": 39.6553,
+    "unique_trips": 17,
+    "n_active_days": 17,
+    "avg_fidelity": 0.4106,
+    "constancy": 0.0467,
+    "avg_hours_per_day": 2.3327,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 2.4204
+    "hours_per_trip": 2.3327
   },
   {
     "h3_index": "897b5bc2a0fffff",
@@ -421944,6 +422376,18 @@
     "avg_hours_per_day": 0.1572,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.1572
+  },
+  {
+    "h3_index": "897b5bc502fffff",
+    "year": 2026,
+    "fishing_hours": 0.6764,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.2667,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.6764,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.6764
   },
   {
     "h3_index": "897b5bc503bffff",
@@ -999591,14 +1000035,14 @@
   {
     "h3_index": "89971586353ffff",
     "year": 2026,
-    "fishing_hours": 0.3503,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.1191,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.3503,
+    "fishing_hours": 0.3528,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0618,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.1764,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3503
+    "hours_per_trip": 0.1764
   },
   {
     "h3_index": "89971586357ffff",
@@ -1001115,14 +1001559,14 @@
   {
     "h3_index": "8997158669bffff",
     "year": 2026,
-    "fishing_hours": 0.0406,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0234,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.0406,
+    "fishing_hours": 0.2917,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.2331,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.1458,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0406
+    "hours_per_trip": 0.1458
   },
   {
     "h3_index": "899715866a7ffff",
@@ -1001259,14 +1001703,14 @@
   {
     "h3_index": "899715866d7ffff",
     "year": 2026,
-    "fishing_hours": 0.5786,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.276,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.5786,
+    "fishing_hours": 0.8919,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.4143,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.446,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.5786
+    "hours_per_trip": 0.446
   },
   {
     "h3_index": "899715866dbffff",
@@ -1011243,26 +1011687,14 @@
   {
     "h3_index": "89971599013ffff",
     "year": 2026,
-    "fishing_hours": 2.01,
-    "unique_trips": 2,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0257,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.67,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 1.005
-  },
-  {
-    "h3_index": "89971599017ffff",
-    "year": 2026,
-    "fishing_hours": 0.29,
+    "fishing_hours": 0.0194,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.0074,
+    "avg_fidelity": 0.0004,
     "constancy": 0.0027,
-    "avg_hours_per_day": 0.29,
+    "avg_hours_per_day": 0.0194,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.29
+    "hours_per_trip": 0.0194
   },
   {
     "h3_index": "8997159901bffff",
@@ -1011279,62 +1011711,14 @@
   {
     "h3_index": "8997159901bffff",
     "year": 2026,
-    "fishing_hours": 1.3422,
-    "unique_trips": 2,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0166,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.4474,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 0.6711
-  },
-  {
-    "h3_index": "8997159902bffff",
-    "year": 2026,
-    "fishing_hours": 0.0197,
+    "fishing_hours": 0.2417,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.0005,
+    "avg_fidelity": 0.0051,
     "constancy": 0.0027,
-    "avg_hours_per_day": 0.0197,
+    "avg_hours_per_day": 0.2417,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0197
-  },
-  {
-    "h3_index": "8997159903bffff",
-    "year": 2026,
-    "fishing_hours": 2.6561,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.068,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 2.6561,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 2.6561
-  },
-  {
-    "h3_index": "89971599077ffff",
-    "year": 2026,
-    "fishing_hours": 5.1511,
-    "unique_trips": 1,
-    "n_active_days": 2,
-    "avg_fidelity": 0.1318,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 2.5756,
-    "avg_visits_per_day": 0.5,
-    "hours_per_trip": 5.1511
-  },
-  {
-    "h3_index": "8997159908fffff",
-    "year": 2026,
-    "fishing_hours": 0.12,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0031,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.12,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.12
+    "hours_per_trip": 0.2417
   },
   {
     "h3_index": "899715990c3ffff",
@@ -1011375,14 +1011759,14 @@
   {
     "h3_index": "899715990c7ffff",
     "year": 2026,
-    "fishing_hours": 3.0783,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0394,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 1.5392,
+    "fishing_hours": 0.3933,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0101,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.3933,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 1.5392
+    "hours_per_trip": 0.3933
   },
   {
     "h3_index": "899715990cbffff",
@@ -1011423,14 +1011807,14 @@
   {
     "h3_index": "899715990cfffff",
     "year": 2026,
-    "fishing_hours": 11.5325,
-    "unique_trips": 3,
-    "n_active_days": 4,
-    "avg_fidelity": 0.0975,
-    "constancy": 0.011,
-    "avg_hours_per_day": 2.8831,
-    "avg_visits_per_day": 0.75,
-    "hours_per_trip": 3.8442
+    "fishing_hours": 3.8692,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0482,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 1.9346,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 1.9346
   },
   {
     "h3_index": "89971599c07ffff",
@@ -1011505,18 +1011889,6 @@
     "hours_per_trip": 3.8136
   },
   {
-    "h3_index": "89971599d9bffff",
-    "year": 2026,
-    "fishing_hours": 0.0975,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0025,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.0975,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0975
-  },
-  {
     "h3_index": "89971599dd3ffff",
     "year": 2025,
     "fishing_hours": 9.0144,
@@ -1011527,18 +1011899,6 @@
     "avg_hours_per_day": 1.5024,
     "avg_visits_per_day": 0.6667,
     "hours_per_trip": 2.2536
-  },
-  {
-    "h3_index": "89971599dd7ffff",
-    "year": 2026,
-    "fishing_hours": 0.3347,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0086,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.3347,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3347
   },
   {
     "h3_index": "89971599ddbffff",
@@ -1031897,7 +1032257,7 @@
     "fishing_hours": 0.1725,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.2227,
+    "avg_fidelity": 0.1591,
     "constancy": 0.0027,
     "avg_hours_per_day": 0.1725,
     "avg_visits_per_day": 1,
@@ -1031909,7 +1032269,7 @@
     "fishing_hours": 0.0792,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.1022,
+    "avg_fidelity": 0.073,
     "constancy": 0.0027,
     "avg_hours_per_day": 0.0792,
     "avg_visits_per_day": 1,
@@ -1031918,14 +1032278,14 @@
   {
     "h3_index": "899726d904fffff",
     "year": 2026,
-    "fishing_hours": 0.5231,
+    "fishing_hours": 0.8322,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.6752,
+    "avg_fidelity": 0.7678,
     "constancy": 0.0027,
-    "avg_hours_per_day": 0.5231,
+    "avg_hours_per_day": 0.8322,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.5231
+    "hours_per_trip": 0.8322
   },
   {
     "h3_index": "899726d9367ffff",
@@ -1044444,6 +1044804,30 @@
     "hours_per_trip": 4.7799
   },
   {
+    "h3_index": "89973301483ffff",
+    "year": 2026,
+    "fishing_hours": 0.1164,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0024,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1164,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1164
+  },
+  {
+    "h3_index": "8997330148fffff",
+    "year": 2026,
+    "fishing_hours": 0.2833,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0059,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.2833,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.2833
+  },
+  {
     "h3_index": "89973301583ffff",
     "year": 2025,
     "fishing_hours": 9.5206,
@@ -1044770,14 +1045154,38 @@
   {
     "h3_index": "89973303003ffff",
     "year": 2026,
-    "fishing_hours": 8.0464,
+    "fishing_hours": 9.8731,
+    "unique_trips": 2,
+    "n_active_days": 4,
+    "avg_fidelity": 0.1339,
+    "constancy": 0.011,
+    "avg_hours_per_day": 2.4683,
+    "avg_visits_per_day": 0.5,
+    "hours_per_trip": 4.9365
+  },
+  {
+    "h3_index": "89973303013ffff",
+    "year": 2026,
+    "fishing_hours": 2.3939,
     "unique_trips": 1,
     "n_active_days": 2,
-    "avg_fidelity": 0.2298,
+    "avg_fidelity": 0.0498,
     "constancy": 0.0055,
-    "avg_hours_per_day": 4.0232,
+    "avg_hours_per_day": 1.1969,
     "avg_visits_per_day": 0.5,
-    "hours_per_trip": 8.0464
+    "hours_per_trip": 2.3939
+  },
+  {
+    "h3_index": "8997330301bffff",
+    "year": 2026,
+    "fishing_hours": 1.1722,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0244,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 1.1722,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 1.1722
   },
   {
     "h3_index": "89973303023ffff",
@@ -1050888,28 +1051296,40 @@
     "hours_per_trip": 0.2903
   },
   {
-    "h3_index": "89973315497ffff",
+    "h3_index": "89973315493ffff",
     "year": 2026,
-    "fishing_hours": 0.7469,
+    "fishing_hours": 0.3722,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.0176,
+    "avg_fidelity": 0.0077,
     "constancy": 0.0027,
-    "avg_hours_per_day": 0.7469,
+    "avg_hours_per_day": 0.3722,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.7469
+    "hours_per_trip": 0.3722
+  },
+  {
+    "h3_index": "89973315497ffff",
+    "year": 2026,
+    "fishing_hours": 3.6319,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0388,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 1.816,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 1.816
   },
   {
     "h3_index": "89973315513ffff",
     "year": 2026,
-    "fishing_hours": 0.3122,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0084,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.3122,
+    "fishing_hours": 0.8975,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0135,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.4488,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3122
+    "hours_per_trip": 0.4488
   },
   {
     "h3_index": "8997331551bffff",
@@ -1050924,16 +1051344,28 @@
     "hours_per_trip": 0.4483
   },
   {
+    "h3_index": "8997331558fffff",
+    "year": 2026,
+    "fishing_hours": 0.2528,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.008,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.2528,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.2528
+  },
+  {
     "h3_index": "899733155c7ffff",
     "year": 2026,
-    "fishing_hours": 14.3072,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.229,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 7.1536,
+    "fishing_hours": 16.9667,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.1808,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 5.6556,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 7.1536
+    "hours_per_trip": 5.6556
   },
   {
     "h3_index": "8997331592fffff",
@@ -1051584,6 +1052016,18 @@
     "hours_per_trip": 0.8339
   },
   {
+    "h3_index": "8997331722bffff",
+    "year": 2026,
+    "fishing_hours": 0.1769,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0037,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1769,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1769
+  },
+  {
     "h3_index": "8997331722fffff",
     "year": 2025,
     "fishing_hours": 0.3456,
@@ -1051598,14 +1052042,14 @@
   {
     "h3_index": "8997331722fffff",
     "year": 2026,
-    "fishing_hours": 0.2308,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0054,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.2308,
+    "fishing_hours": 1.0247,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.011,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.5124,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2308
+    "hours_per_trip": 0.5124
   },
   {
     "h3_index": "89973317283ffff",
@@ -1051666,6 +1052110,18 @@
     "avg_hours_per_day": 0.7553,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.7553
+  },
+  {
+    "h3_index": "8997331734bffff",
+    "year": 2026,
+    "fishing_hours": 0.7336,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0152,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.7336,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.7336
   },
   {
     "h3_index": "89973317357ffff",
@@ -1051910,26 +1052366,26 @@
   {
     "h3_index": "89973318243ffff",
     "year": 2026,
-    "fishing_hours": 1.5725,
-    "unique_trips": 2,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0359,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.5242,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 0.7862
+    "fishing_hours": 6.2308,
+    "unique_trips": 3,
+    "n_active_days": 5,
+    "avg_fidelity": 0.0562,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 1.2462,
+    "avg_visits_per_day": 0.6,
+    "hours_per_trip": 2.0769
   },
   {
     "h3_index": "89973318247ffff",
     "year": 2026,
-    "fishing_hours": 6.925,
-    "unique_trips": 3,
-    "n_active_days": 4,
-    "avg_fidelity": 0.0909,
-    "constancy": 0.011,
-    "avg_hours_per_day": 1.7312,
-    "avg_visits_per_day": 0.75,
-    "hours_per_trip": 2.3083
+    "fishing_hours": 12.5308,
+    "unique_trips": 4,
+    "n_active_days": 6,
+    "avg_fidelity": 0.0973,
+    "constancy": 0.0165,
+    "avg_hours_per_day": 2.0885,
+    "avg_visits_per_day": 0.6667,
+    "hours_per_trip": 3.1327
   },
   {
     "h3_index": "8997331824bffff",
@@ -1051958,14 +1052414,14 @@
   {
     "h3_index": "89973318257ffff",
     "year": 2026,
-    "fishing_hours": 0.7817,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0172,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.3908,
+    "fishing_hours": 0.7828,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0115,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.2609,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3908
+    "hours_per_trip": 0.2609
   },
   {
     "h3_index": "8997331825bffff",
@@ -1051990,6 +1052446,30 @@
     "avg_hours_per_day": 0.2878,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.2878
+  },
+  {
+    "h3_index": "899733182c3ffff",
+    "year": 2026,
+    "fishing_hours": 0.0517,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0011,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0517,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0517
+  },
+  {
+    "h3_index": "899733182cfffff",
+    "year": 2026,
+    "fishing_hours": 0.3686,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0077,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.3686,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.3686
   },
   {
     "h3_index": "89973318303ffff",
@@ -1053082,6 +1053562,30 @@
     "avg_hours_per_day": 0.446,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.446
+  },
+  {
+    "h3_index": "89973319ca3ffff",
+    "year": 2026,
+    "fishing_hours": 0.9211,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0191,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.9211,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.9211
+  },
+  {
+    "h3_index": "89973319ca7ffff",
+    "year": 2026,
+    "fishing_hours": 6.9528,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.1445,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 6.9528,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 6.9528
   },
   {
     "h3_index": "89973319cabffff",
@@ -1054382,14 +1054886,14 @@
   {
     "h3_index": "8997331b403ffff",
     "year": 2026,
-    "fishing_hours": 44.1267,
-    "unique_trips": 10,
-    "n_active_days": 17,
-    "avg_fidelity": 0.1298,
-    "constancy": 0.0467,
-    "avg_hours_per_day": 2.5957,
-    "avg_visits_per_day": 0.5882,
-    "hours_per_trip": 4.4127
+    "fishing_hours": 49.7336,
+    "unique_trips": 11,
+    "n_active_days": 19,
+    "avg_fidelity": 0.1286,
+    "constancy": 0.0522,
+    "avg_hours_per_day": 2.6176,
+    "avg_visits_per_day": 0.5789,
+    "hours_per_trip": 4.5212
   },
   {
     "h3_index": "8997331b407ffff",
@@ -1054406,14 +1054910,14 @@
   {
     "h3_index": "8997331b407ffff",
     "year": 2026,
-    "fishing_hours": 1.7017,
-    "unique_trips": 5,
-    "n_active_days": 6,
-    "avg_fidelity": 0.0102,
-    "constancy": 0.0165,
-    "avg_hours_per_day": 0.2836,
-    "avg_visits_per_day": 0.8333,
-    "hours_per_trip": 0.3403
+    "fishing_hours": 2.2439,
+    "unique_trips": 6,
+    "n_active_days": 7,
+    "avg_fidelity": 0.0104,
+    "constancy": 0.0192,
+    "avg_hours_per_day": 0.3206,
+    "avg_visits_per_day": 0.8571,
+    "hours_per_trip": 0.374
   },
   {
     "h3_index": "8997331b40bffff",
@@ -1054454,14 +1054958,14 @@
   {
     "h3_index": "8997331b40fffff",
     "year": 2026,
-    "fishing_hours": 1.5933,
-    "unique_trips": 4,
-    "n_active_days": 5,
-    "avg_fidelity": 0.0131,
-    "constancy": 0.0137,
-    "avg_hours_per_day": 0.3187,
-    "avg_visits_per_day": 0.8,
-    "hours_per_trip": 0.3983
+    "fishing_hours": 2.1406,
+    "unique_trips": 5,
+    "n_active_days": 6,
+    "avg_fidelity": 0.0128,
+    "constancy": 0.0165,
+    "avg_hours_per_day": 0.3568,
+    "avg_visits_per_day": 0.8333,
+    "hours_per_trip": 0.4281
   },
   {
     "h3_index": "8997331b413ffff",
@@ -1054478,26 +1054982,26 @@
   {
     "h3_index": "8997331b413ffff",
     "year": 2026,
-    "fishing_hours": 23.0828,
-    "unique_trips": 6,
-    "n_active_days": 9,
-    "avg_fidelity": 0.1239,
-    "constancy": 0.0247,
-    "avg_hours_per_day": 2.5648,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 3.8471
+    "fishing_hours": 28.7864,
+    "unique_trips": 7,
+    "n_active_days": 11,
+    "avg_fidelity": 0.1231,
+    "constancy": 0.0302,
+    "avg_hours_per_day": 2.6169,
+    "avg_visits_per_day": 0.6364,
+    "hours_per_trip": 4.1123
   },
   {
     "h3_index": "8997331b417ffff",
     "year": 2026,
-    "fishing_hours": 0.4969,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0043,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.1656,
+    "fishing_hours": 0.5564,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0036,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.1391,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1656
+    "hours_per_trip": 0.1391
   },
   {
     "h3_index": "8997331b41bffff",
@@ -1054514,14 +1055018,14 @@
   {
     "h3_index": "8997331b41bffff",
     "year": 2026,
-    "fishing_hours": 17.4833,
-    "unique_trips": 5,
-    "n_active_days": 8,
-    "avg_fidelity": 0.1358,
-    "constancy": 0.022,
-    "avg_hours_per_day": 2.1854,
-    "avg_visits_per_day": 0.625,
-    "hours_per_trip": 3.4967
+    "fishing_hours": 17.7733,
+    "unique_trips": 6,
+    "n_active_days": 9,
+    "avg_fidelity": 0.1142,
+    "constancy": 0.0247,
+    "avg_hours_per_day": 1.9748,
+    "avg_visits_per_day": 0.6667,
+    "hours_per_trip": 2.9622
   },
   {
     "h3_index": "8997331b433ffff",
@@ -1054606,6 +1055110,18 @@
     "avg_hours_per_day": 0.1439,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.1439
+  },
+  {
+    "h3_index": "8997331b4c7ffff",
+    "year": 2026,
+    "fishing_hours": 0.2989,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0062,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.2989,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.2989
   },
   {
     "h3_index": "8997331b4cfffff",
@@ -1064474,14 +1064990,14 @@
   {
     "h3_index": "8997336412fffff",
     "year": 2026,
-    "fishing_hours": 33.5106,
-    "unique_trips": 14,
-    "n_active_days": 21,
-    "avg_fidelity": 0.1521,
-    "constancy": 0.0577,
-    "avg_hours_per_day": 1.5957,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 2.3936
+    "fishing_hours": 33.2647,
+    "unique_trips": 13,
+    "n_active_days": 20,
+    "avg_fidelity": 0.1633,
+    "constancy": 0.0549,
+    "avg_hours_per_day": 1.6632,
+    "avg_visits_per_day": 0.65,
+    "hours_per_trip": 2.5588
   },
   {
     "h3_index": "89973364147ffff",
@@ -1064666,14 +1065182,14 @@
   {
     "h3_index": "89973364e93ffff",
     "year": 2026,
-    "fishing_hours": 46.4983,
-    "unique_trips": 16,
-    "n_active_days": 26,
-    "avg_fidelity": 0.1615,
-    "constancy": 0.0714,
-    "avg_hours_per_day": 1.7884,
-    "avg_visits_per_day": 0.6154,
-    "hours_per_trip": 2.9061
+    "fishing_hours": 45.9311,
+    "unique_trips": 15,
+    "n_active_days": 25,
+    "avg_fidelity": 0.1713,
+    "constancy": 0.0687,
+    "avg_hours_per_day": 1.8372,
+    "avg_visits_per_day": 0.6,
+    "hours_per_trip": 3.0621
   },
   {
     "h3_index": "89973364e97ffff",
@@ -1064690,14 +1065206,14 @@
   {
     "h3_index": "89973364e97ffff",
     "year": 2026,
-    "fishing_hours": 2.8925,
-    "unique_trips": 12,
-    "n_active_days": 13,
-    "avg_fidelity": 0.0109,
-    "constancy": 0.0357,
-    "avg_hours_per_day": 0.2225,
-    "avg_visits_per_day": 0.9231,
-    "hours_per_trip": 0.241
+    "fishing_hours": 2.7919,
+    "unique_trips": 11,
+    "n_active_days": 12,
+    "avg_fidelity": 0.0116,
+    "constancy": 0.033,
+    "avg_hours_per_day": 0.2327,
+    "avg_visits_per_day": 0.9167,
+    "hours_per_trip": 0.2538
   },
   {
     "h3_index": "89973364ebbffff",
@@ -1064810,14 +1065326,14 @@
   {
     "h3_index": "8997336718fffff",
     "year": 2026,
-    "fishing_hours": 2.5289,
-    "unique_trips": 4,
-    "n_active_days": 4,
-    "avg_fidelity": 0.0148,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.6322,
+    "fishing_hours": 1.3664,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0099,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.4555,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.6322
+    "hours_per_trip": 0.4555
   },
   {
     "h3_index": "89973367193ffff",
@@ -1064858,14 +1065374,14 @@
   {
     "h3_index": "89973367523ffff",
     "year": 2026,
-    "fishing_hours": 41.0475,
-    "unique_trips": 11,
-    "n_active_days": 15,
-    "avg_fidelity": 0.0948,
-    "constancy": 0.0412,
-    "avg_hours_per_day": 2.7365,
-    "avg_visits_per_day": 0.7333,
-    "hours_per_trip": 3.7316
+    "fishing_hours": 36.8472,
+    "unique_trips": 10,
+    "n_active_days": 13,
+    "avg_fidelity": 0.0936,
+    "constancy": 0.0357,
+    "avg_hours_per_day": 2.8344,
+    "avg_visits_per_day": 0.7692,
+    "hours_per_trip": 3.6847
   },
   {
     "h3_index": "89973367527ffff",
@@ -1064894,14 +1065410,14 @@
   {
     "h3_index": "8997336752bffff",
     "year": 2026,
-    "fishing_hours": 38.8006,
-    "unique_trips": 11,
-    "n_active_days": 21,
-    "avg_fidelity": 0.2353,
-    "constancy": 0.0577,
-    "avg_hours_per_day": 1.8476,
-    "avg_visits_per_day": 0.5238,
-    "hours_per_trip": 3.5273
+    "fishing_hours": 34.7278,
+    "unique_trips": 10,
+    "n_active_days": 19,
+    "avg_fidelity": 0.2484,
+    "constancy": 0.0522,
+    "avg_hours_per_day": 1.8278,
+    "avg_visits_per_day": 0.5263,
+    "hours_per_trip": 3.4728
   },
   {
     "h3_index": "8997336752fffff",
@@ -1064918,14 +1065434,14 @@
   {
     "h3_index": "8997336752fffff",
     "year": 2026,
-    "fishing_hours": 1.4253,
-    "unique_trips": 4,
-    "n_active_days": 4,
-    "avg_fidelity": 0.0082,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.3563,
+    "fishing_hours": 1.1753,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0088,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.3918,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3563
+    "hours_per_trip": 0.3918
   },
   {
     "h3_index": "89973367533ffff",
@@ -1064942,14 +1065458,14 @@
   {
     "h3_index": "89973367533ffff",
     "year": 2026,
-    "fishing_hours": 14.6569,
-    "unique_trips": 8,
-    "n_active_days": 11,
-    "avg_fidelity": 0.0593,
-    "constancy": 0.0302,
-    "avg_hours_per_day": 1.3324,
-    "avg_visits_per_day": 0.7273,
-    "hours_per_trip": 1.8321
+    "fishing_hours": 14.5619,
+    "unique_trips": 7,
+    "n_active_days": 10,
+    "avg_fidelity": 0.0674,
+    "constancy": 0.0275,
+    "avg_hours_per_day": 1.4562,
+    "avg_visits_per_day": 0.7,
+    "hours_per_trip": 2.0803
   },
   {
     "h3_index": "89973367537ffff",
@@ -1064990,14 +1065506,14 @@
   {
     "h3_index": "8997336753bffff",
     "year": 2026,
-    "fishing_hours": 15.7378,
-    "unique_trips": 9,
-    "n_active_days": 14,
-    "avg_fidelity": 0.057,
-    "constancy": 0.0385,
-    "avg_hours_per_day": 1.1241,
-    "avg_visits_per_day": 0.6429,
-    "hours_per_trip": 1.7486
+    "fishing_hours": 12.4403,
+    "unique_trips": 8,
+    "n_active_days": 12,
+    "avg_fidelity": 0.0536,
+    "constancy": 0.033,
+    "avg_hours_per_day": 1.0367,
+    "avg_visits_per_day": 0.6667,
+    "hours_per_trip": 1.555
   },
   {
     "h3_index": "89973367577ffff",
@@ -1065446,14 +1065962,14 @@
   {
     "h3_index": "8997336e28fffff",
     "year": 2026,
-    "fishing_hours": 7.5994,
-    "unique_trips": 7,
-    "n_active_days": 7,
-    "avg_fidelity": 0.0327,
-    "constancy": 0.0192,
-    "avg_hours_per_day": 1.0856,
+    "fishing_hours": 7.3067,
+    "unique_trips": 6,
+    "n_active_days": 6,
+    "avg_fidelity": 0.0369,
+    "constancy": 0.0165,
+    "avg_hours_per_day": 1.2178,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 1.0856
+    "hours_per_trip": 1.2178
   },
   {
     "h3_index": "8997336e2a3ffff",
@@ -1065470,14 +1065986,14 @@
   {
     "h3_index": "8997336e2a3ffff",
     "year": 2026,
-    "fishing_hours": 4.9539,
-    "unique_trips": 5,
-    "n_active_days": 5,
-    "avg_fidelity": 0.029,
-    "constancy": 0.0137,
-    "avg_hours_per_day": 0.9908,
+    "fishing_hours": 2.6514,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0215,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.6628,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.9908
+    "hours_per_trip": 0.6628
   },
   {
     "h3_index": "8997336e2abffff",
@@ -1065494,14 +1066010,14 @@
   {
     "h3_index": "8997336e2abffff",
     "year": 2026,
-    "fishing_hours": 0.8914,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0103,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.4457,
+    "fishing_hours": 0.8533,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0197,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.8533,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.4457
+    "hours_per_trip": 0.8533
   },
   {
     "h3_index": "8997336e2afffff",
@@ -1065542,14 +1066058,14 @@
   {
     "h3_index": "8997336e2b3ffff",
     "year": 2026,
-    "fishing_hours": 3.6828,
-    "unique_trips": 5,
-    "n_active_days": 5,
-    "avg_fidelity": 0.0272,
-    "constancy": 0.0137,
-    "avg_hours_per_day": 0.7366,
+    "fishing_hours": 3.3722,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0321,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.8431,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.7366
+    "hours_per_trip": 0.8431
   },
   {
     "h3_index": "8997336e2b7ffff",
@@ -1065578,14 +1066094,14 @@
   {
     "h3_index": "8997336e2bbffff",
     "year": 2026,
-    "fishing_hours": 1.8086,
-    "unique_trips": 4,
-    "n_active_days": 4,
-    "avg_fidelity": 0.0112,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.4522,
+    "fishing_hours": 1.7683,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0145,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.5894,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.4522
+    "hours_per_trip": 0.5894
   },
   {
     "h3_index": "8997336e303ffff",
@@ -1067198,14 +1067714,14 @@
   {
     "h3_index": "89973380c23ffff",
     "year": 2026,
-    "fishing_hours": 28.1839,
-    "unique_trips": 6,
-    "n_active_days": 7,
-    "avg_fidelity": 0.1258,
-    "constancy": 0.0192,
-    "avg_hours_per_day": 4.0263,
-    "avg_visits_per_day": 0.8571,
-    "hours_per_trip": 4.6973
+    "fishing_hours": 34.2769,
+    "unique_trips": 7,
+    "n_active_days": 9,
+    "avg_fidelity": 0.1355,
+    "constancy": 0.0247,
+    "avg_hours_per_day": 3.8085,
+    "avg_visits_per_day": 0.7778,
+    "hours_per_trip": 4.8967
   },
   {
     "h3_index": "89973380c27ffff",
@@ -1067222,26 +1067738,26 @@
   {
     "h3_index": "89973380c27ffff",
     "year": 2026,
-    "fishing_hours": 0.0814,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0018,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.0814,
+    "fishing_hours": 0.305,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0045,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.1525,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0814
+    "hours_per_trip": 0.1525
   },
   {
     "h3_index": "89973380c2bffff",
     "year": 2026,
-    "fishing_hours": 1.0289,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.022,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.5144,
+    "fishing_hours": 1.4756,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.0194,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.4919,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.5144
+    "hours_per_trip": 0.4919
   },
   {
     "h3_index": "89973380c2fffff",
@@ -1067258,14 +1067774,14 @@
   {
     "h3_index": "89973380c2fffff",
     "year": 2026,
-    "fishing_hours": 2.0508,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0272,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 1.0254,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 1.0254
+    "fishing_hours": 2.9539,
+    "unique_trips": 3,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0277,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.7385,
+    "avg_visits_per_day": 0.75,
+    "hours_per_trip": 0.9846
   },
   {
     "h3_index": "89973380c33ffff",
@@ -1069728,16 +1070244,28 @@
     "hours_per_trip": 0.3821
   },
   {
+    "h3_index": "89973385a8bffff",
+    "year": 2026,
+    "fishing_hours": 0.0011,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0011,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0011
+  },
+  {
     "h3_index": "89973385a93ffff",
     "year": 2026,
-    "fishing_hours": 4.4706,
-    "unique_trips": 6,
-    "n_active_days": 7,
-    "avg_fidelity": 0.0236,
-    "constancy": 0.0192,
-    "avg_hours_per_day": 0.6387,
-    "avg_visits_per_day": 0.8571,
-    "hours_per_trip": 0.7451
+    "fishing_hours": 4.8064,
+    "unique_trips": 7,
+    "n_active_days": 8,
+    "avg_fidelity": 0.0217,
+    "constancy": 0.022,
+    "avg_hours_per_day": 0.6008,
+    "avg_visits_per_day": 0.875,
+    "hours_per_trip": 0.6866
   },
   {
     "h3_index": "89973385a97ffff",
@@ -1069754,14 +1070282,14 @@
   {
     "h3_index": "89973385a9bffff",
     "year": 2026,
-    "fishing_hours": 22.2017,
-    "unique_trips": 6,
-    "n_active_days": 8,
-    "avg_fidelity": 0.1426,
-    "constancy": 0.022,
-    "avg_hours_per_day": 2.7752,
-    "avg_visits_per_day": 0.75,
-    "hours_per_trip": 3.7003
+    "fishing_hours": 28.1383,
+    "unique_trips": 7,
+    "n_active_days": 9,
+    "avg_fidelity": 0.1492,
+    "constancy": 0.0247,
+    "avg_hours_per_day": 3.1265,
+    "avg_visits_per_day": 0.7778,
+    "hours_per_trip": 4.0198
   },
   {
     "h3_index": "89973385e67ffff",
@@ -1075238,14 +1075766,14 @@
   {
     "h3_index": "89973395097ffff",
     "year": 2026,
-    "fishing_hours": 22.1425,
-    "unique_trips": 5,
-    "n_active_days": 6,
-    "avg_fidelity": 0.2754,
-    "constancy": 0.0165,
-    "avg_hours_per_day": 3.6904,
-    "avg_visits_per_day": 0.8333,
-    "hours_per_trip": 4.4285
+    "fishing_hours": 22.7875,
+    "unique_trips": 6,
+    "n_active_days": 7,
+    "avg_fidelity": 0.233,
+    "constancy": 0.0192,
+    "avg_hours_per_day": 3.2554,
+    "avg_visits_per_day": 0.8571,
+    "hours_per_trip": 3.7979
   },
   {
     "h3_index": "899733950c3ffff",
@@ -1075262,14 +1075790,14 @@
   {
     "h3_index": "899733950c3ffff",
     "year": 2026,
-    "fishing_hours": 0.3406,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0074,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.3406,
+    "fishing_hours": 1.9169,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0287,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.9585,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3406
+    "hours_per_trip": 0.9585
   },
   {
     "h3_index": "899733950cbffff",
@@ -1075298,14 +1075826,14 @@
   {
     "h3_index": "899733950d3ffff",
     "year": 2026,
-    "fishing_hours": 23.87,
-    "unique_trips": 9,
-    "n_active_days": 10,
-    "avg_fidelity": 0.0897,
-    "constancy": 0.0275,
-    "avg_hours_per_day": 2.387,
-    "avg_visits_per_day": 0.9,
-    "hours_per_trip": 2.6522
+    "fishing_hours": 35.2247,
+    "unique_trips": 10,
+    "n_active_days": 12,
+    "avg_fidelity": 0.1168,
+    "constancy": 0.033,
+    "avg_hours_per_day": 2.9354,
+    "avg_visits_per_day": 0.8333,
+    "hours_per_trip": 3.5225
   },
   {
     "h3_index": "899733950d7ffff",
@@ -1075322,14 +1075850,14 @@
   {
     "h3_index": "899733950d7ffff",
     "year": 2026,
-    "fishing_hours": 0.5611,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0129,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.2806,
+    "fishing_hours": 0.8872,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.012,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.2957,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2806
+    "hours_per_trip": 0.2957
   },
   {
     "h3_index": "899733950dbffff",
@@ -1075346,14 +1075874,14 @@
   {
     "h3_index": "899733950dbffff",
     "year": 2026,
-    "fishing_hours": 4.1403,
-    "unique_trips": 2,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0719,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 1.3801,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 2.0701
+    "fishing_hours": 4.2869,
+    "unique_trips": 3,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0495,
+    "constancy": 0.011,
+    "avg_hours_per_day": 1.0717,
+    "avg_visits_per_day": 0.75,
+    "hours_per_trip": 1.429
   },
   {
     "h3_index": "8997339510bffff",
@@ -1080890,14 +1081418,14 @@
   {
     "h3_index": "899733b9883ffff",
     "year": 2026,
-    "fishing_hours": 1.3744,
-    "unique_trips": 1,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0671,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.6872,
+    "fishing_hours": 2.8525,
+    "unique_trips": 2,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0489,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.7131,
     "avg_visits_per_day": 0.5,
-    "hours_per_trip": 1.3744
+    "hours_per_trip": 1.4262
   },
   {
     "h3_index": "899733b9887ffff",
@@ -1080962,14 +1081490,14 @@
   {
     "h3_index": "899733b988fffff",
     "year": 2026,
-    "fishing_hours": 6.2147,
-    "unique_trips": 2,
-    "n_active_days": 3,
-    "avg_fidelity": 0.1295,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 2.0716,
-    "avg_visits_per_day": 0.6667,
-    "hours_per_trip": 3.1074
+    "fishing_hours": 10.4881,
+    "unique_trips": 3,
+    "n_active_days": 5,
+    "avg_fidelity": 0.116,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 2.0976,
+    "avg_visits_per_day": 0.6,
+    "hours_per_trip": 3.496
   },
   {
     "h3_index": "899733b989bffff",
@@ -1089938,14 +1090466,14 @@
   {
     "h3_index": "89973518133ffff",
     "year": 2026,
-    "fishing_hours": 0.0775,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0024,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.0775,
+    "fishing_hours": 0.5133,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.015,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.2567,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0775
+    "hours_per_trip": 0.2567
   },
   {
     "h3_index": "89973518137ffff",
@@ -1090094,14 +1090622,14 @@
   {
     "h3_index": "8997351850bffff",
     "year": 2026,
-    "fishing_hours": 0.12,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0037,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.12,
+    "fishing_hours": 0.4,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0107,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.2,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.12
+    "hours_per_trip": 0.2
   },
   {
     "h3_index": "8997351850fffff",
@@ -1090296,6 +1090824,18 @@
     "hours_per_trip": 0.2511
   },
   {
+    "h3_index": "89973518e03ffff",
+    "year": 2026,
+    "fishing_hours": 0.0628,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.004,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0628,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0628
+  },
+  {
     "h3_index": "89973518e07ffff",
     "year": 2026,
     "fishing_hours": 6.2144,
@@ -1090306,6 +1090846,30 @@
     "avg_hours_per_day": 6.2144,
     "avg_visits_per_day": 1,
     "hours_per_trip": 6.2144
+  },
+  {
+    "h3_index": "89973518e13ffff",
+    "year": 2026,
+    "fishing_hours": 2.21,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.1404,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 2.21,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 2.21
+  },
+  {
+    "h3_index": "89973518e17ffff",
+    "year": 2026,
+    "fishing_hours": 0.3619,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.023,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.3619,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.3619
   },
   {
     "h3_index": "89973518e43ffff",
@@ -1090440,6 +1091004,42 @@
     "hours_per_trip": 3.3583
   },
   {
+    "h3_index": "89973519863ffff",
+    "year": 2026,
+    "fishing_hours": 0.3944,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0251,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.3944,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.3944
+  },
+  {
+    "h3_index": "899735198a7ffff",
+    "year": 2026,
+    "fishing_hours": 0.1897,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0121,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1897,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1897
+  },
+  {
+    "h3_index": "899735199dbffff",
+    "year": 2026,
+    "fishing_hours": 4.7114,
+    "unique_trips": 1,
+    "n_active_days": 2,
+    "avg_fidelity": 0.2993,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 2.3557,
+    "avg_visits_per_day": 0.5,
+    "hours_per_trip": 4.7114
+  },
+  {
     "h3_index": "89973519ad3ffff",
     "year": 2026,
     "fishing_hours": 0.0622,
@@ -1090450,6 +1091050,30 @@
     "avg_hours_per_day": 0.0622,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.0622
+  },
+  {
+    "h3_index": "89973519bd3ffff",
+    "year": 2026,
+    "fishing_hours": 0.3517,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0223,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.3517,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.3517
+  },
+  {
+    "h3_index": "89973519bdbffff",
+    "year": 2026,
+    "fishing_hours": 1.6281,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.1034,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 1.6281,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 1.6281
   },
   {
     "h3_index": "89973519c03ffff",
@@ -1090560,6 +1091184,18 @@
     "hours_per_trip": 2.9697
   },
   {
+    "h3_index": "89973519d6bffff",
+    "year": 2026,
+    "fishing_hours": 0.0214,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0014,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0214,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0214
+  },
+  {
     "h3_index": "89973519db3ffff",
     "year": 2025,
     "fishing_hours": 1.2142,
@@ -1090654,6 +1091290,18 @@
     "avg_hours_per_day": 0.3119,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.3119
+  },
+  {
+    "h3_index": "8997351a18bffff",
+    "year": 2026,
+    "fishing_hours": 0.4672,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0297,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.4672,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.4672
   },
   {
     "h3_index": "8997351a193ffff",
@@ -1090766,14 +1091414,14 @@
   {
     "h3_index": "8997351aa6bffff",
     "year": 2026,
-    "fishing_hours": 0.0214,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0007,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.0214,
+    "fishing_hours": 0.9917,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0312,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.4958,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0214
+    "hours_per_trip": 0.4958
   },
   {
     "h3_index": "8997351aa77ffff",
@@ -1090790,14 +1091438,14 @@
   {
     "h3_index": "8997351aa7bffff",
     "year": 2026,
-    "fishing_hours": 0.3303,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0115,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.3303,
+    "fishing_hours": 3.0222,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0913,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 1.5111,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3303
+    "hours_per_trip": 1.5111
   },
   {
     "h3_index": "8997351ac4bffff",
@@ -1091594,14 +1092242,14 @@
   {
     "h3_index": "8997356d0d7ffff",
     "year": 2026,
-    "fishing_hours": 0,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0,
+    "fishing_hours": 0.9628,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0306,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.4814,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0
+    "hours_per_trip": 0.4814
   },
   {
     "h3_index": "8997356d4a3ffff",
@@ -1092458,14 +1093106,14 @@
   {
     "h3_index": "8997921124bffff",
     "year": 2026,
-    "fishing_hours": 21.7311,
-    "unique_trips": 61,
-    "n_active_days": 62,
-    "avg_fidelity": 0.0844,
-    "constancy": 0.1703,
-    "avg_hours_per_day": 0.3505,
-    "avg_visits_per_day": 0.9839,
-    "hours_per_trip": 0.3562
+    "fishing_hours": 21.9436,
+    "unique_trips": 62,
+    "n_active_days": 63,
+    "avg_fidelity": 0.0837,
+    "constancy": 0.1731,
+    "avg_hours_per_day": 0.3483,
+    "avg_visits_per_day": 0.9841,
+    "hours_per_trip": 0.3539
   },
   {
     "h3_index": "8997921124fffff",
@@ -1092482,14 +1093130,14 @@
   {
     "h3_index": "8997921124fffff",
     "year": 2026,
-    "fishing_hours": 51.9547,
-    "unique_trips": 79,
-    "n_active_days": 81,
+    "fishing_hours": 52.6847,
+    "unique_trips": 80,
+    "n_active_days": 82,
     "avg_fidelity": 0.1396,
-    "constancy": 0.2225,
-    "avg_hours_per_day": 0.6414,
-    "avg_visits_per_day": 0.9753,
-    "hours_per_trip": 0.6577
+    "constancy": 0.2253,
+    "avg_hours_per_day": 0.6425,
+    "avg_visits_per_day": 0.9756,
+    "hours_per_trip": 0.6586
   },
   {
     "h3_index": "89979211253ffff",
@@ -1092518,14 +1093166,14 @@
   {
     "h3_index": "8997921125bffff",
     "year": 2026,
-    "fishing_hours": 0.9108,
-    "unique_trips": 12,
-    "n_active_days": 12,
-    "avg_fidelity": 0.017,
-    "constancy": 0.033,
-    "avg_hours_per_day": 0.0759,
+    "fishing_hours": 0.9589,
+    "unique_trips": 13,
+    "n_active_days": 13,
+    "avg_fidelity": 0.0164,
+    "constancy": 0.0357,
+    "avg_hours_per_day": 0.0738,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0759
+    "hours_per_trip": 0.0738
   },
   {
     "h3_index": "8997921129bffff",
@@ -1093925,7 +1094573,7 @@
     "fishing_hours": 2.5236,
     "unique_trips": 4,
     "n_active_days": 4,
-    "avg_fidelity": 0.1166,
+    "avg_fidelity": 0.1168,
     "constancy": 0.011,
     "avg_hours_per_day": 0.6309,
     "avg_visits_per_day": 1,
@@ -1094105,7 +1094753,7 @@
     "fishing_hours": 2.9639,
     "unique_trips": 7,
     "n_active_days": 7,
-    "avg_fidelity": 0.1022,
+    "avg_fidelity": 0.1026,
     "constancy": 0.0192,
     "avg_hours_per_day": 0.4234,
     "avg_visits_per_day": 1,
@@ -1094129,7 +1094777,7 @@
     "fishing_hours": 2.4906,
     "unique_trips": 5,
     "n_active_days": 5,
-    "avg_fidelity": 0.1004,
+    "avg_fidelity": 0.1029,
     "constancy": 0.0137,
     "avg_hours_per_day": 0.4981,
     "avg_visits_per_day": 1,
@@ -1094141,7 +1094789,7 @@
     "fishing_hours": 1.3867,
     "unique_trips": 5,
     "n_active_days": 5,
-    "avg_fidelity": 0.0678,
+    "avg_fidelity": 0.0681,
     "constancy": 0.0137,
     "avg_hours_per_day": 0.2773,
     "avg_visits_per_day": 1,
@@ -1094153,7 +1094801,7 @@
     "fishing_hours": 5.1781,
     "unique_trips": 10,
     "n_active_days": 10,
-    "avg_fidelity": 0.1919,
+    "avg_fidelity": 0.192,
     "constancy": 0.0275,
     "avg_hours_per_day": 0.5178,
     "avg_visits_per_day": 1,
@@ -1094165,7 +1094813,7 @@
     "fishing_hours": 5.3767,
     "unique_trips": 15,
     "n_active_days": 15,
-    "avg_fidelity": 0.1149,
+    "avg_fidelity": 0.1152,
     "constancy": 0.0412,
     "avg_hours_per_day": 0.3584,
     "avg_visits_per_day": 1,
@@ -1094177,7 +1094825,7 @@
     "fishing_hours": 6.8072,
     "unique_trips": 11,
     "n_active_days": 11,
-    "avg_fidelity": 0.1364,
+    "avg_fidelity": 0.1366,
     "constancy": 0.0302,
     "avg_hours_per_day": 0.6188,
     "avg_visits_per_day": 1,
@@ -1094273,7 +1094921,7 @@
     "fishing_hours": 0.3489,
     "unique_trips": 3,
     "n_active_days": 3,
-    "avg_fidelity": 0.0283,
+    "avg_fidelity": 0.0288,
     "constancy": 0.0082,
     "avg_hours_per_day": 0.1163,
     "avg_visits_per_day": 1,
@@ -1094333,7 +1094981,7 @@
     "fishing_hours": 0.0033,
     "unique_trips": 1,
     "n_active_days": 1,
-    "avg_fidelity": 0.0007,
+    "avg_fidelity": 0.0008,
     "constancy": 0.0027,
     "avg_hours_per_day": 0.0033,
     "avg_visits_per_day": 1,
@@ -1094690,14 +1095338,14 @@
   {
     "h3_index": "8997921a52fffff",
     "year": 2026,
-    "fishing_hours": 0.2397,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.0489,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.0799,
+    "fishing_hours": 0.275,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.0383,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.0688,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0799
+    "hours_per_trip": 0.0688
   },
   {
     "h3_index": "8997921a533ffff",
@@ -1094750,14 +1095398,14 @@
   {
     "h3_index": "8997921a547ffff",
     "year": 2026,
-    "fishing_hours": 5.7311,
-    "unique_trips": 12,
-    "n_active_days": 12,
-    "avg_fidelity": 0.1057,
-    "constancy": 0.033,
-    "avg_hours_per_day": 0.4776,
+    "fishing_hours": 8.6058,
+    "unique_trips": 13,
+    "n_active_days": 13,
+    "avg_fidelity": 0.1398,
+    "constancy": 0.0357,
+    "avg_hours_per_day": 0.662,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.4776
+    "hours_per_trip": 0.662
   },
   {
     "h3_index": "8997921a54bffff",
@@ -1094777,7 +1095425,7 @@
     "fishing_hours": 7.6503,
     "unique_trips": 12,
     "n_active_days": 13,
-    "avg_fidelity": 0.2107,
+    "avg_fidelity": 0.2108,
     "constancy": 0.0357,
     "avg_hours_per_day": 0.5885,
     "avg_visits_per_day": 0.9231,
@@ -1094798,14 +1095446,14 @@
   {
     "h3_index": "8997921a557ffff",
     "year": 2026,
-    "fishing_hours": 10.1317,
-    "unique_trips": 14,
-    "n_active_days": 14,
-    "avg_fidelity": 0.1667,
-    "constancy": 0.0385,
-    "avg_hours_per_day": 0.7237,
+    "fishing_hours": 10.5294,
+    "unique_trips": 15,
+    "n_active_days": 15,
+    "avg_fidelity": 0.1607,
+    "constancy": 0.0412,
+    "avg_hours_per_day": 0.702,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.7237
+    "hours_per_trip": 0.702
   },
   {
     "h3_index": "8997921a55bffff",
@@ -1094834,14 +1095482,14 @@
   {
     "h3_index": "8997921a567ffff",
     "year": 2026,
-    "fishing_hours": 0.7878,
+    "fishing_hours": 0.6033,
     "unique_trips": 7,
     "n_active_days": 7,
-    "avg_fidelity": 0.028,
+    "avg_fidelity": 0.0223,
     "constancy": 0.0192,
-    "avg_hours_per_day": 0.1125,
+    "avg_hours_per_day": 0.0862,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1125
+    "hours_per_trip": 0.0862
   },
   {
     "h3_index": "8997921a56bffff",
@@ -1094849,7 +1095497,7 @@
     "fishing_hours": 1.3883,
     "unique_trips": 7,
     "n_active_days": 7,
-    "avg_fidelity": 0.0578,
+    "avg_fidelity": 0.0579,
     "constancy": 0.0192,
     "avg_hours_per_day": 0.1983,
     "avg_visits_per_day": 1,
@@ -1094861,7 +1095509,7 @@
     "fishing_hours": 0.2781,
     "unique_trips": 2,
     "n_active_days": 2,
-    "avg_fidelity": 0.0258,
+    "avg_fidelity": 0.0262,
     "constancy": 0.0055,
     "avg_hours_per_day": 0.139,
     "avg_visits_per_day": 1,
@@ -1094870,14 +1095518,14 @@
   {
     "h3_index": "8997921a573ffff",
     "year": 2026,
-    "fishing_hours": 4.0683,
-    "unique_trips": 12,
-    "n_active_days": 12,
-    "avg_fidelity": 0.0854,
-    "constancy": 0.033,
-    "avg_hours_per_day": 0.339,
+    "fishing_hours": 4.2103,
+    "unique_trips": 13,
+    "n_active_days": 13,
+    "avg_fidelity": 0.0809,
+    "constancy": 0.0357,
+    "avg_hours_per_day": 0.3239,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.339
+    "hours_per_trip": 0.3239
   },
   {
     "h3_index": "8997921a577ffff",
@@ -1094885,7 +1095533,7 @@
     "fishing_hours": 1.3211,
     "unique_trips": 11,
     "n_active_days": 11,
-    "avg_fidelity": 0.0299,
+    "avg_fidelity": 0.03,
     "constancy": 0.0302,
     "avg_hours_per_day": 0.1201,
     "avg_visits_per_day": 1,
@@ -1094894,14 +1095542,14 @@
   {
     "h3_index": "8997921a57bffff",
     "year": 2026,
-    "fishing_hours": 5.5072,
-    "unique_trips": 12,
-    "n_active_days": 13,
-    "avg_fidelity": 0.0748,
-    "constancy": 0.0357,
-    "avg_hours_per_day": 0.4236,
-    "avg_visits_per_day": 0.9231,
-    "hours_per_trip": 0.4589
+    "fishing_hours": 6.3022,
+    "unique_trips": 13,
+    "n_active_days": 14,
+    "avg_fidelity": 0.0814,
+    "constancy": 0.0385,
+    "avg_hours_per_day": 0.4502,
+    "avg_visits_per_day": 0.9286,
+    "hours_per_trip": 0.4848
   },
   {
     "h3_index": "8997921a583ffff",
@@ -1095854,14 +1096502,14 @@
   {
     "h3_index": "89979288323ffff",
     "year": 2026,
-    "fishing_hours": 1.6158,
-    "unique_trips": 6,
-    "n_active_days": 6,
-    "avg_fidelity": 0.0464,
-    "constancy": 0.0165,
-    "avg_hours_per_day": 0.2693,
+    "fishing_hours": 1.6486,
+    "unique_trips": 7,
+    "n_active_days": 7,
+    "avg_fidelity": 0.0405,
+    "constancy": 0.0192,
+    "avg_hours_per_day": 0.2355,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2693
+    "hours_per_trip": 0.2355
   },
   {
     "h3_index": "89979288327ffff",
@@ -1095878,26 +1096526,26 @@
   {
     "h3_index": "8997928832bffff",
     "year": 2026,
-    "fishing_hours": 4.1369,
-    "unique_trips": 5,
-    "n_active_days": 5,
-    "avg_fidelity": 0.1801,
-    "constancy": 0.0137,
-    "avg_hours_per_day": 0.8274,
+    "fishing_hours": 4.7206,
+    "unique_trips": 6,
+    "n_active_days": 6,
+    "avg_fidelity": 0.1648,
+    "constancy": 0.0165,
+    "avg_hours_per_day": 0.7868,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.8274
+    "hours_per_trip": 0.7868
   },
   {
     "h3_index": "8997928832fffff",
     "year": 2026,
-    "fishing_hours": 7.5836,
-    "unique_trips": 6,
-    "n_active_days": 6,
-    "avg_fidelity": 0.2741,
-    "constancy": 0.0165,
-    "avg_hours_per_day": 1.2639,
+    "fishing_hours": 7.7172,
+    "unique_trips": 7,
+    "n_active_days": 7,
+    "avg_fidelity": 0.2378,
+    "constancy": 0.0192,
+    "avg_hours_per_day": 1.1025,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 1.2639
+    "hours_per_trip": 1.1025
   },
   {
     "h3_index": "89979288333ffff",
@@ -1095926,14 +1096574,14 @@
   {
     "h3_index": "8997928833bffff",
     "year": 2026,
-    "fishing_hours": 0.3392,
-    "unique_trips": 1,
-    "n_active_days": 1,
-    "avg_fidelity": 0.0586,
-    "constancy": 0.0027,
-    "avg_hours_per_day": 0.3392,
+    "fishing_hours": 0.3603,
+    "unique_trips": 2,
+    "n_active_days": 2,
+    "avg_fidelity": 0.0309,
+    "constancy": 0.0055,
+    "avg_hours_per_day": 0.1801,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3392
+    "hours_per_trip": 0.1801
   },
   {
     "h3_index": "89979288367ffff",
@@ -1095950,14 +1096598,14 @@
   {
     "h3_index": "89979288377ffff",
     "year": 2026,
-    "fishing_hours": 1.5872,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.1806,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.7936,
+    "fishing_hours": 2.7678,
+    "unique_trips": 3,
+    "n_active_days": 3,
+    "avg_fidelity": 0.1799,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.9226,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.7936
+    "hours_per_trip": 0.9226
   },
   {
     "h3_index": "89979288383ffff",
@@ -1096094,14 +1096742,14 @@
   {
     "h3_index": "899792883c7ffff",
     "year": 2026,
-    "fishing_hours": 18.2544,
-    "unique_trips": 12,
-    "n_active_days": 13,
-    "avg_fidelity": 0.3928,
-    "constancy": 0.0357,
-    "avg_hours_per_day": 1.4042,
-    "avg_visits_per_day": 0.9231,
-    "hours_per_trip": 1.5212
+    "fishing_hours": 18.5381,
+    "unique_trips": 13,
+    "n_active_days": 14,
+    "avg_fidelity": 0.3659,
+    "constancy": 0.0385,
+    "avg_hours_per_day": 1.3241,
+    "avg_visits_per_day": 0.9286,
+    "hours_per_trip": 1.426
   },
   {
     "h3_index": "899792883cfffff",
@@ -1096416,6 +1097064,18 @@
     "hours_per_trip": 0.1069
   },
   {
+    "h3_index": "89979288a77ffff",
+    "year": 2026,
+    "fishing_hours": 0.3814,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0577,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.3814,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.3814
+  },
+  {
     "h3_index": "89979288a83ffff",
     "year": 2025,
     "fishing_hours": 3.2217,
@@ -1096670,14 +1097330,14 @@
   {
     "h3_index": "89979288e5bffff",
     "year": 2026,
-    "fishing_hours": 6.8803,
-    "unique_trips": 7,
-    "n_active_days": 6,
-    "avg_fidelity": 0.2402,
-    "constancy": 0.0165,
-    "avg_hours_per_day": 1.1467,
-    "avg_visits_per_day": 1.1667,
-    "hours_per_trip": 0.9829
+    "fishing_hours": 9.3208,
+    "unique_trips": 8,
+    "n_active_days": 7,
+    "avg_fidelity": 0.2563,
+    "constancy": 0.0192,
+    "avg_hours_per_day": 1.3315,
+    "avg_visits_per_day": 1.1429,
+    "hours_per_trip": 1.1651
   },
   {
     "h3_index": "89979288e67ffff",
@@ -1097294,14 +1097954,14 @@
   {
     "h3_index": "89979289d97ffff",
     "year": 2026,
-    "fishing_hours": 1.6511,
-    "unique_trips": 4,
-    "n_active_days": 4,
-    "avg_fidelity": 0.0705,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.4128,
+    "fishing_hours": 3.2056,
+    "unique_trips": 5,
+    "n_active_days": 5,
+    "avg_fidelity": 0.1034,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 0.6411,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.4128
+    "hours_per_trip": 0.6411
   },
   {
     "h3_index": "89979289da3ffff",
@@ -1106617,14 +1107277,14 @@
   {
     "h3_index": "89979481103ffff",
     "year": 2026,
-    "fishing_hours": 1.6344,
-    "unique_trips": 9,
-    "n_active_days": 9,
-    "avg_fidelity": 0.0766,
-    "constancy": 0.0247,
-    "avg_hours_per_day": 0.1816,
+    "fishing_hours": 1.7122,
+    "unique_trips": 10,
+    "n_active_days": 10,
+    "avg_fidelity": 0.071,
+    "constancy": 0.0275,
+    "avg_hours_per_day": 0.1712,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.1816
+    "hours_per_trip": 0.1712
   },
   {
     "h3_index": "89979481107ffff",
@@ -1106689,26 +1107349,26 @@
   {
     "h3_index": "89979481113ffff",
     "year": 2026,
-    "fishing_hours": 5.4297,
-    "unique_trips": 16,
-    "n_active_days": 16,
-    "avg_fidelity": 0.1309,
-    "constancy": 0.044,
-    "avg_hours_per_day": 0.3394,
+    "fishing_hours": 5.5881,
+    "unique_trips": 17,
+    "n_active_days": 17,
+    "avg_fidelity": 0.1258,
+    "constancy": 0.0467,
+    "avg_hours_per_day": 0.3287,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3394
+    "hours_per_trip": 0.3287
   },
   {
     "h3_index": "89979481117ffff",
     "year": 2026,
-    "fishing_hours": 3.5231,
-    "unique_trips": 14,
-    "n_active_days": 14,
-    "avg_fidelity": 0.1038,
-    "constancy": 0.0385,
-    "avg_hours_per_day": 0.2516,
+    "fishing_hours": 3.5742,
+    "unique_trips": 15,
+    "n_active_days": 15,
+    "avg_fidelity": 0.0978,
+    "constancy": 0.0412,
+    "avg_hours_per_day": 0.2383,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2516
+    "hours_per_trip": 0.2383
   },
   {
     "h3_index": "8997948111bffff",
@@ -1107301,14 +1107961,14 @@
   {
     "h3_index": "8997948118fffff",
     "year": 2026,
-    "fishing_hours": 7.0586,
-    "unique_trips": 22,
-    "n_active_days": 22,
-    "avg_fidelity": 0.147,
-    "constancy": 0.0604,
-    "avg_hours_per_day": 0.3208,
+    "fishing_hours": 7.0892,
+    "unique_trips": 23,
+    "n_active_days": 23,
+    "avg_fidelity": 0.1409,
+    "constancy": 0.0632,
+    "avg_hours_per_day": 0.3082,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3208
+    "hours_per_trip": 0.3082
   },
   {
     "h3_index": "89979481193ffff",
@@ -1108933,14 +1109593,14 @@
   {
     "h3_index": "8997948140bffff",
     "year": 2026,
-    "fishing_hours": 0.8806,
-    "unique_trips": 4,
-    "n_active_days": 4,
-    "avg_fidelity": 0.1085,
-    "constancy": 0.011,
-    "avg_hours_per_day": 0.2201,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2201
+    "fishing_hours": 1.1644,
+    "unique_trips": 6,
+    "n_active_days": 5,
+    "avg_fidelity": 0.0896,
+    "constancy": 0.0137,
+    "avg_hours_per_day": 0.2329,
+    "avg_visits_per_day": 1.2,
+    "hours_per_trip": 0.1941
   },
   {
     "h3_index": "8997948140fffff",
@@ -1109185,14 +1109845,14 @@
   {
     "h3_index": "89979481443ffff",
     "year": 2026,
-    "fishing_hours": 2.2736,
-    "unique_trips": 9,
-    "n_active_days": 8,
-    "avg_fidelity": 0.1014,
-    "constancy": 0.022,
-    "avg_hours_per_day": 0.2842,
-    "avg_visits_per_day": 1.125,
-    "hours_per_trip": 0.2526
+    "fishing_hours": 4.8261,
+    "unique_trips": 11,
+    "n_active_days": 9,
+    "avg_fidelity": 0.1723,
+    "constancy": 0.0247,
+    "avg_hours_per_day": 0.5362,
+    "avg_visits_per_day": 1.2222,
+    "hours_per_trip": 0.4387
   },
   {
     "h3_index": "89979481447ffff",
@@ -1109209,14 +1109869,14 @@
   {
     "h3_index": "89979481447ffff",
     "year": 2026,
-    "fishing_hours": 2.0767,
-    "unique_trips": 8,
-    "n_active_days": 8,
-    "avg_fidelity": 0.0788,
-    "constancy": 0.022,
-    "avg_hours_per_day": 0.2596,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2596
+    "fishing_hours": 2.7819,
+    "unique_trips": 10,
+    "n_active_days": 9,
+    "avg_fidelity": 0.0901,
+    "constancy": 0.0247,
+    "avg_hours_per_day": 0.3091,
+    "avg_visits_per_day": 1.1111,
+    "hours_per_trip": 0.2782
   },
   {
     "h3_index": "8997948144bffff",
@@ -1109257,14 +1109917,14 @@
   {
     "h3_index": "8997948144fffff",
     "year": 2026,
-    "fishing_hours": 8.8139,
-    "unique_trips": 10,
-    "n_active_days": 10,
-    "avg_fidelity": 0.2948,
-    "constancy": 0.0275,
-    "avg_hours_per_day": 0.8814,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.8814
+    "fishing_hours": 9.4778,
+    "unique_trips": 12,
+    "n_active_days": 11,
+    "avg_fidelity": 0.2672,
+    "constancy": 0.0302,
+    "avg_hours_per_day": 0.8616,
+    "avg_visits_per_day": 1.0909,
+    "hours_per_trip": 0.7898
   },
   {
     "h3_index": "89979481453ffff",
@@ -1109281,14 +1109941,14 @@
   {
     "h3_index": "89979481453ffff",
     "year": 2026,
-    "fishing_hours": 0.5533,
-    "unique_trips": 6,
-    "n_active_days": 6,
-    "avg_fidelity": 0.0565,
-    "constancy": 0.0165,
-    "avg_hours_per_day": 0.0922,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0922
+    "fishing_hours": 1.2192,
+    "unique_trips": 8,
+    "n_active_days": 7,
+    "avg_fidelity": 0.0751,
+    "constancy": 0.0192,
+    "avg_hours_per_day": 0.1742,
+    "avg_visits_per_day": 1.1429,
+    "hours_per_trip": 0.1524
   },
   {
     "h3_index": "89979481457ffff",
@@ -1109305,14 +1109965,14 @@
   {
     "h3_index": "89979481457ffff",
     "year": 2026,
-    "fishing_hours": 0.5589,
-    "unique_trips": 6,
-    "n_active_days": 6,
-    "avg_fidelity": 0.0372,
-    "constancy": 0.0165,
-    "avg_hours_per_day": 0.0931,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.0931
+    "fishing_hours": 0.8603,
+    "unique_trips": 8,
+    "n_active_days": 7,
+    "avg_fidelity": 0.043,
+    "constancy": 0.0192,
+    "avg_hours_per_day": 0.1229,
+    "avg_visits_per_day": 1.1429,
+    "hours_per_trip": 0.1075
   },
   {
     "h3_index": "8997948145bffff",
@@ -1110121,14 +1110781,14 @@
   {
     "h3_index": "8997948155bffff",
     "year": 2026,
-    "fishing_hours": 1.0992,
-    "unique_trips": 5,
-    "n_active_days": 5,
-    "avg_fidelity": 0.0793,
-    "constancy": 0.0137,
-    "avg_hours_per_day": 0.2198,
+    "fishing_hours": 1.7019,
+    "unique_trips": 6,
+    "n_active_days": 6,
+    "avg_fidelity": 0.0931,
+    "constancy": 0.0165,
+    "avg_hours_per_day": 0.2837,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2198
+    "hours_per_trip": 0.2837
   },
   {
     "h3_index": "89979481563ffff",
@@ -1110145,14 +1110805,14 @@
   {
     "h3_index": "89979481563ffff",
     "year": 2026,
-    "fishing_hours": 5.0297,
-    "unique_trips": 16,
-    "n_active_days": 16,
-    "avg_fidelity": 0.1009,
-    "constancy": 0.044,
-    "avg_hours_per_day": 0.3144,
+    "fishing_hours": 6.3125,
+    "unique_trips": 17,
+    "n_active_days": 17,
+    "avg_fidelity": 0.1153,
+    "constancy": 0.0467,
+    "avg_hours_per_day": 0.3713,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3144
+    "hours_per_trip": 0.3713
   },
   {
     "h3_index": "89979481567ffff",
@@ -1110169,14 +1110829,14 @@
   {
     "h3_index": "89979481567ffff",
     "year": 2026,
-    "fishing_hours": 4.3069,
-    "unique_trips": 17,
-    "n_active_days": 17,
-    "avg_fidelity": 0.088,
-    "constancy": 0.0467,
-    "avg_hours_per_day": 0.2533,
+    "fishing_hours": 4.7975,
+    "unique_trips": 18,
+    "n_active_days": 18,
+    "avg_fidelity": 0.0905,
+    "constancy": 0.0495,
+    "avg_hours_per_day": 0.2665,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2533
+    "hours_per_trip": 0.2665
   },
   {
     "h3_index": "8997948156bffff",
@@ -1110193,14 +1110853,14 @@
   {
     "h3_index": "8997948156bffff",
     "year": 2026,
-    "fishing_hours": 3.1992,
-    "unique_trips": 12,
-    "n_active_days": 12,
-    "avg_fidelity": 0.1002,
-    "constancy": 0.033,
-    "avg_hours_per_day": 0.2666,
+    "fishing_hours": 3.5536,
+    "unique_trips": 13,
+    "n_active_days": 13,
+    "avg_fidelity": 0.0998,
+    "constancy": 0.0357,
+    "avg_hours_per_day": 0.2734,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2666
+    "hours_per_trip": 0.2734
   },
   {
     "h3_index": "8997948156fffff",
@@ -1110217,14 +1110877,14 @@
   {
     "h3_index": "8997948156fffff",
     "year": 2026,
-    "fishing_hours": 4.7639,
-    "unique_trips": 18,
-    "n_active_days": 19,
-    "avg_fidelity": 0.0868,
-    "constancy": 0.0522,
-    "avg_hours_per_day": 0.2507,
-    "avg_visits_per_day": 0.9474,
-    "hours_per_trip": 0.2647
+    "fishing_hours": 5.3694,
+    "unique_trips": 19,
+    "n_active_days": 20,
+    "avg_fidelity": 0.0908,
+    "constancy": 0.0549,
+    "avg_hours_per_day": 0.2685,
+    "avg_visits_per_day": 0.95,
+    "hours_per_trip": 0.2826
   },
   {
     "h3_index": "89979481573ffff",
@@ -1110242,13 +1110902,13 @@
     "h3_index": "89979481573ffff",
     "year": 2026,
     "fishing_hours": 4.2014,
-    "unique_trips": 17,
-    "n_active_days": 16,
-    "avg_fidelity": 0.0894,
-    "constancy": 0.044,
-    "avg_hours_per_day": 0.2626,
-    "avg_visits_per_day": 1.0625,
-    "hours_per_trip": 0.2471
+    "unique_trips": 18,
+    "n_active_days": 17,
+    "avg_fidelity": 0.0844,
+    "constancy": 0.0467,
+    "avg_hours_per_day": 0.2471,
+    "avg_visits_per_day": 1.0588,
+    "hours_per_trip": 0.2334
   },
   {
     "h3_index": "89979481577ffff",
@@ -1110265,14 +1110925,14 @@
   {
     "h3_index": "89979481577ffff",
     "year": 2026,
-    "fishing_hours": 2.6414,
-    "unique_trips": 9,
-    "n_active_days": 8,
-    "avg_fidelity": 0.0997,
-    "constancy": 0.022,
-    "avg_hours_per_day": 0.3302,
-    "avg_visits_per_day": 1.125,
-    "hours_per_trip": 0.2935
+    "fishing_hours": 2.6836,
+    "unique_trips": 10,
+    "n_active_days": 9,
+    "avg_fidelity": 0.0908,
+    "constancy": 0.0247,
+    "avg_hours_per_day": 0.2982,
+    "avg_visits_per_day": 1.1111,
+    "hours_per_trip": 0.2684
   },
   {
     "h3_index": "8997948157bffff",
@@ -1110289,14 +1110949,14 @@
   {
     "h3_index": "8997948157bffff",
     "year": 2026,
-    "fishing_hours": 3.0733,
-    "unique_trips": 14,
-    "n_active_days": 14,
-    "avg_fidelity": 0.1045,
-    "constancy": 0.0385,
-    "avg_hours_per_day": 0.2195,
+    "fishing_hours": 3.0861,
+    "unique_trips": 15,
+    "n_active_days": 15,
+    "avg_fidelity": 0.0978,
+    "constancy": 0.0412,
+    "avg_hours_per_day": 0.2057,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.2195
+    "hours_per_trip": 0.2057
   },
   {
     "h3_index": "899794815abffff",
@@ -1114141,14 +1114801,14 @@
   {
     "h3_index": "8997948336fffff",
     "year": 2026,
-    "fishing_hours": 1.5811,
-    "unique_trips": 13,
-    "n_active_days": 11,
-    "avg_fidelity": 0.0608,
-    "constancy": 0.0302,
-    "avg_hours_per_day": 0.1437,
-    "avg_visits_per_day": 1.1818,
-    "hours_per_trip": 0.1216
+    "fishing_hours": 1.59,
+    "unique_trips": 14,
+    "n_active_days": 12,
+    "avg_fidelity": 0.0567,
+    "constancy": 0.033,
+    "avg_hours_per_day": 0.1325,
+    "avg_visits_per_day": 1.1667,
+    "hours_per_trip": 0.1136
   },
   {
     "h3_index": "89979488007ffff",
@@ -1155960,14 +1156620,14 @@
   {
     "h3_index": "8997a6c9c03ffff",
     "year": 2026,
-    "fishing_hours": 21.3692,
-    "unique_trips": 73,
-    "n_active_days": 71,
-    "avg_fidelity": 0.1151,
-    "constancy": 0.1951,
-    "avg_hours_per_day": 0.301,
-    "avg_visits_per_day": 1.0282,
-    "hours_per_trip": 0.2927
+    "fishing_hours": 21.4642,
+    "unique_trips": 74,
+    "n_active_days": 72,
+    "avg_fidelity": 0.123,
+    "constancy": 0.1978,
+    "avg_hours_per_day": 0.2981,
+    "avg_visits_per_day": 1.0278,
+    "hours_per_trip": 0.2901
   },
   {
     "h3_index": "8997a6c9c07ffff",
@@ -1155984,13 +1156644,13 @@
   {
     "h3_index": "8997a6c9c07ffff",
     "year": 2026,
-    "fishing_hours": 42.9025,
-    "unique_trips": 136,
-    "n_active_days": 118,
-    "avg_fidelity": 0.1277,
-    "constancy": 0.3242,
-    "avg_hours_per_day": 0.3636,
-    "avg_visits_per_day": 1.1525,
+    "fishing_hours": 43.2225,
+    "unique_trips": 137,
+    "n_active_days": 119,
+    "avg_fidelity": 0.1335,
+    "constancy": 0.3269,
+    "avg_hours_per_day": 0.3632,
+    "avg_visits_per_day": 1.1513,
     "hours_per_trip": 0.3155
   },
   {
@@ -1156008,14 +1156668,14 @@
   {
     "h3_index": "8997a6c9c0bffff",
     "year": 2026,
-    "fishing_hours": 4.4833,
-    "unique_trips": 22,
-    "n_active_days": 25,
-    "avg_fidelity": 0.1024,
-    "constancy": 0.0687,
-    "avg_hours_per_day": 0.1793,
-    "avg_visits_per_day": 0.88,
-    "hours_per_trip": 0.2038
+    "fishing_hours": 4.5239,
+    "unique_trips": 23,
+    "n_active_days": 26,
+    "avg_fidelity": 0.111,
+    "constancy": 0.0714,
+    "avg_hours_per_day": 0.174,
+    "avg_visits_per_day": 0.8846,
+    "hours_per_trip": 0.1967
   },
   {
     "h3_index": "8997a6c9c0fffff",
@@ -1156320,14 +1156980,14 @@
   {
     "h3_index": "8997a6c9cabffff",
     "year": 2026,
-    "fishing_hours": 11.0039,
-    "unique_trips": 62,
-    "n_active_days": 54,
-    "avg_fidelity": 0.076,
-    "constancy": 0.1484,
-    "avg_hours_per_day": 0.2038,
-    "avg_visits_per_day": 1.1481,
-    "hours_per_trip": 0.1775
+    "fishing_hours": 11.0272,
+    "unique_trips": 63,
+    "n_active_days": 55,
+    "avg_fidelity": 0.0759,
+    "constancy": 0.1511,
+    "avg_hours_per_day": 0.2005,
+    "avg_visits_per_day": 1.1455,
+    "hours_per_trip": 0.175
   },
   {
     "h3_index": "8997a6c9cc3ffff",
@@ -1156524,14 +1157184,14 @@
   {
     "h3_index": "8997a6c9e2fffff",
     "year": 2026,
-    "fishing_hours": 43.8194,
-    "unique_trips": 172,
-    "n_active_days": 158,
-    "avg_fidelity": 0.158,
-    "constancy": 0.4341,
-    "avg_hours_per_day": 0.2773,
-    "avg_visits_per_day": 1.0886,
-    "hours_per_trip": 0.2548
+    "fishing_hours": 43.8239,
+    "unique_trips": 173,
+    "n_active_days": 159,
+    "avg_fidelity": 0.1572,
+    "constancy": 0.4368,
+    "avg_hours_per_day": 0.2756,
+    "avg_visits_per_day": 1.0881,
+    "hours_per_trip": 0.2533
   },
   {
     "h3_index": "8997a6c9e3bffff",
@@ -1193660,6 +1194320,18 @@
     "hours_per_trip": 0.235
   },
   {
+    "h3_index": "89bc896b4a3ffff",
+    "year": 2026,
+    "fishing_hours": 0.0208,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0278,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.0208,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.0208
+  },
+  {
     "h3_index": "89bc896b603ffff",
     "year": 2026,
     "fishing_hours": 0.9219,
@@ -1203236,6 +1203908,30 @@
     "hours_per_trip": 0.1139
   },
   {
+    "h3_index": "89bc8979b43ffff",
+    "year": 2026,
+    "fishing_hours": 0.5644,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.754,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.5644,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.5644
+  },
+  {
+    "h3_index": "89bc8979b4bffff",
+    "year": 2026,
+    "fishing_hours": 0.1633,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.2182,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1633,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1633
+  },
+  {
     "h3_index": "89bc8979b5bffff",
     "year": 2026,
     "fishing_hours": 0.3294,
@@ -1205854,14 +1206550,14 @@
   {
     "h3_index": "89bc8a6d943ffff",
     "year": 2026,
-    "fishing_hours": 1.2497,
-    "unique_trips": 2,
-    "n_active_days": 2,
-    "avg_fidelity": 0.0792,
-    "constancy": 0.0055,
-    "avg_hours_per_day": 0.6249,
-    "avg_visits_per_day": 1,
-    "hours_per_trip": 0.6249
+    "fishing_hours": 1.8619,
+    "unique_trips": 4,
+    "n_active_days": 3,
+    "avg_fidelity": 0.2087,
+    "constancy": 0.0082,
+    "avg_hours_per_day": 0.6206,
+    "avg_visits_per_day": 1.3333,
+    "hours_per_trip": 0.4655
   },
   {
     "h3_index": "89bc8a6d94bffff",
@@ -1205914,14 +1206610,14 @@
   {
     "h3_index": "89bc8a6d95bffff",
     "year": 2026,
-    "fishing_hours": 0.9742,
-    "unique_trips": 3,
-    "n_active_days": 3,
-    "avg_fidelity": 0.2586,
-    "constancy": 0.0082,
-    "avg_hours_per_day": 0.3247,
+    "fishing_hours": 0.975,
+    "unique_trips": 4,
+    "n_active_days": 4,
+    "avg_fidelity": 0.1942,
+    "constancy": 0.011,
+    "avg_hours_per_day": 0.2438,
     "avg_visits_per_day": 1,
-    "hours_per_trip": 0.3247
+    "hours_per_trip": 0.2438
   },
   {
     "h3_index": "89bc8a6d963ffff",
@@ -1206706,14 +1207402,14 @@
   {
     "h3_index": "89bc8a6db37ffff",
     "year": 2026,
-    "fishing_hours": 8.6256,
-    "unique_trips": 38,
-    "n_active_days": 36,
-    "avg_fidelity": 0.1452,
-    "constancy": 0.0989,
-    "avg_hours_per_day": 0.2396,
-    "avg_visits_per_day": 1.0556,
-    "hours_per_trip": 0.227
+    "fishing_hours": 8.8781,
+    "unique_trips": 39,
+    "n_active_days": 37,
+    "avg_fidelity": 0.1485,
+    "constancy": 0.1016,
+    "avg_hours_per_day": 0.2399,
+    "avg_visits_per_day": 1.0541,
+    "hours_per_trip": 0.2276
   },
   {
     "h3_index": "89bc8a6db3bffff",
@@ -1206730,14 +1207426,14 @@
   {
     "h3_index": "89bc8a6db3bffff",
     "year": 2026,
-    "fishing_hours": 11.0764,
-    "unique_trips": 44,
-    "n_active_days": 41,
-    "avg_fidelity": 0.1385,
-    "constancy": 0.1126,
-    "avg_hours_per_day": 0.2702,
-    "avg_visits_per_day": 1.0732,
-    "hours_per_trip": 0.2517
+    "fishing_hours": 11.2078,
+    "unique_trips": 45,
+    "n_active_days": 42,
+    "avg_fidelity": 0.1386,
+    "constancy": 0.1154,
+    "avg_hours_per_day": 0.2669,
+    "avg_visits_per_day": 1.0714,
+    "hours_per_trip": 0.2491
   },
   {
     "h3_index": "89bc8a6db43ffff",
@@ -1207078,14 +1207774,14 @@
   {
     "h3_index": "89bc8a6dbafffff",
     "year": 2026,
-    "fishing_hours": 10.93,
-    "unique_trips": 22,
-    "n_active_days": 25,
-    "avg_fidelity": 0.2832,
-    "constancy": 0.0687,
-    "avg_hours_per_day": 0.4372,
-    "avg_visits_per_day": 0.88,
-    "hours_per_trip": 0.4968
+    "fishing_hours": 11.6478,
+    "unique_trips": 23,
+    "n_active_days": 26,
+    "avg_fidelity": 0.3103,
+    "constancy": 0.0714,
+    "avg_hours_per_day": 0.448,
+    "avg_visits_per_day": 0.8846,
+    "hours_per_trip": 0.5064
   },
   {
     "h3_index": "89bc8a6dbb3ffff",
@@ -1210532,6 +1211228,18 @@
     "hours_per_trip": 0.9575
   },
   {
+    "h3_index": "89bc8b08347ffff",
+    "year": 2026,
+    "fishing_hours": 0.9964,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.1834,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.9964,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.9964
+  },
+  {
     "h3_index": "89bc8b0834bffff",
     "year": 2025,
     "fishing_hours": 0.9781,
@@ -1210602,6 +1211310,18 @@
     "avg_hours_per_day": 0.1847,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.1847
+  },
+  {
+    "h3_index": "89bc8b0837bffff",
+    "year": 2026,
+    "fishing_hours": 0.1389,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.0256,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 0.1389,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 0.1389
   },
   {
     "h3_index": "89bc8b083a7ffff",
@@ -1213136,6 +1213856,18 @@
     "hours_per_trip": 0.2579
   },
   {
+    "h3_index": "89bc8b0946bffff",
+    "year": 2026,
+    "fishing_hours": 1.8808,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.3463,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 1.8808,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 1.8808
+  },
+  {
     "h3_index": "89bc8b0946fffff",
     "year": 2025,
     "fishing_hours": 0.5158,
@@ -1213458,6 +1214190,18 @@
     "avg_hours_per_day": 0.1078,
     "avg_visits_per_day": 1,
     "hours_per_trip": 0.1078
+  },
+  {
+    "h3_index": "89bc8b096a7ffff",
+    "year": 2026,
+    "fishing_hours": 2.4158,
+    "unique_trips": 1,
+    "n_active_days": 1,
+    "avg_fidelity": 0.4447,
+    "constancy": 0.0027,
+    "avg_hours_per_day": 2.4158,
+    "avg_visits_per_day": 1,
+    "hours_per_trip": 2.4158
   },
   {
     "h3_index": "89bc8b096c3ffff",
@@ -1241422,14 +1242166,14 @@
   {
     "h3_index": "89bc9ba4e4bffff",
     "year": 2026,
-    "fishing_hours": 2.5125,
-    "unique_trips": 6,
-    "n_active_days": 7,
-    "avg_fidelity": 0.1549,
-    "constancy": 0.0192,
-    "avg_hours_per_day": 0.3589,
-    "avg_visits_per_day": 0.8571,
-    "hours_per_trip": 0.4188
+    "fishing_hours": 2.5525,
+    "unique_trips": 7,
+    "n_active_days": 8,
+    "avg_fidelity": 0.1389,
+    "constancy": 0.022,
+    "avg_hours_per_day": 0.3191,
+    "avg_visits_per_day": 0.875,
+    "hours_per_trip": 0.3646
   },
   {
     "h3_index": "89bc9ba4e4fffff",
@@ -1244122,14 +1244866,14 @@
   {
     "h3_index": "89bc9ba5db7ffff",
     "year": 2026,
-    "fishing_hours": 10.2231,
-    "unique_trips": 13,
-    "n_active_days": 12,
-    "avg_fidelity": 0.3615,
-    "constancy": 0.033,
-    "avg_hours_per_day": 0.8519,
-    "avg_visits_per_day": 1.0833,
-    "hours_per_trip": 0.7864
+    "fishing_hours": 11.1222,
+    "unique_trips": 14,
+    "n_active_days": 13,
+    "avg_fidelity": 0.4041,
+    "constancy": 0.0357,
+    "avg_hours_per_day": 0.8556,
+    "avg_visits_per_day": 1.0769,
+    "hours_per_trip": 0.7944
   },
   {
     "h3_index": "89bc9ba5dc3ffff",
