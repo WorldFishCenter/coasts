@@ -22369,11 +22369,11 @@
       },
       {
         "date": "2026-12-01T00:00:00Z",
-        "mean_cpue": null,
+        "mean_cpue": 3.422850982,
         "mean_cpua": null,
-        "mean_rpue": null,
+        "mean_rpue": 10.722222222,
         "mean_rpua": null,
-        "mean_price_kg": null
+        "mean_price_kg": 3.70946376
       }
     ]
   },
